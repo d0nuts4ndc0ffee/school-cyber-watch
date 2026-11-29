@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-11-28T10:47:53Z",
+  "lastRunAt": "2026-11-29T10:47:53Z",
   "lastRunStatus": "ok",
-  "lastRunSummary": "Routine check: ran 18 US searches; no new US incidents found and no confirmed new developments on existing records (Richmond, Perry Local, Michigan State, Meadows Valley, Ridgway, Vanderbilt). Hits such as Buffalo, Baltimore County, Uvalde and Harvard date from earlier years and were not added.",
+  "lastRunSummary": "Routine check: ran 18 US searches; no new US incidents found and no confirmed new developments on existing records (Perry Local, Michigan State, Vanderbilt, Ridgway). Hits such as Portland (ME) Public Schools (Feb 2025 incident), Valley View ISD (Dec 2025), Uvalde and Buffalo date from earlier years and were not added.",
   "coverageStart": "2026-01-01"
 }
