@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-01T10:48:50Z",
+  "lastRunAt": "2026-12-02T10:55:00Z",
   "lastRunStatus": "ok",
-  "lastRunSummary": "Routine check: ran about 15 US searches (district, college, community college, ransomware claims, regional, and follow-ups on Perry Local, Michigan State, Vanderbilt); no new in-window US incidents and no new developments on existing records. Hits such as Springfield MA (Sep 2026), Bellflower USD (Jun 2026), Harvard alumni (Nov 2025) and Mecklenburg County VA predate the window or were already out of scope and were not added.",
+  "lastRunSummary": "Routine check: ran about 15 US searches (district, ransomware closures, breach notices, outages, university, college, community college, leak-site claims, regional, plus follow-ups on Vanderbilt, Michigan State, Battle Creek and the other unconfirmed records); no new in-window US incidents and no new developments on existing records. Hits such as Springfield MA, Slate Valley VT, Perry Local, Freehold Township and Kearney predate the window or are already tracked/stale.",
   "coverageStart": "2026-01-01"
 }
