@@ -1,5 +1,253 @@
 [
   {
+    "id": "waterbury-public-schools",
+    "name": "Waterbury Public Schools",
+    "sector": "K-12",
+    "place": "Waterbury, Connecticut",
+    "country": "United States",
+    "state": "Connecticut",
+    "date": "2026-11-25",
+    "dateApprox": false,
+    "type": "access",
+    "impacts": [
+      "outage",
+      "data"
+    ],
+    "summary": "City officials said abnormal activity was spotted the day before Thanksgiving, and about 1,500 district accounts were accessed before systems were taken offline. They believe the aim was a ransomware attack. Emails and some human resources material may have been accessed, and the investigation could take about a month. Students returned with minor disruption, though phones and the electronic meal system were affected.",
+    "people": 1500,
+    "peopleNote": "district accounts accessed, per city officials",
+    "sources": [
+      {
+        "label": "WFSB",
+        "url": "https://www.wfsb.com/2026/12/01/waterbury-leaders-release-more-details-school-district-cybersecurity-incident/"
+      },
+      {
+        "label": "WSHU",
+        "url": "https://www.wshu.org/connecticut-news/2026-12-02/ct-waterbury-schools-will-investigate-cyberattack"
+      },
+      {
+        "label": "FOX61 via Yahoo",
+        "url": "https://www.yahoo.com/news/articles/details-waterbury-school-district-hit-213909726.html"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/waterbury-schools-cyber-incident/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "jackson-madison-county-school-system",
+    "name": "Jackson-Madison County School System",
+    "sector": "K-12",
+    "place": "Jackson, Tennessee",
+    "country": "United States",
+    "state": "Tennessee",
+    "date": "2026-11-29",
+    "dateApprox": false,
+    "type": "other",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "The district says a cybersecurity incident has disrupted its local network, internet connectivity and locally hosted services; reports of problems began on 29 November. Cloud services are still working and schools remain in session. The district initially said it had no indication data was compromised, and says the investigation is continuing.",
+    "sources": [
+      {
+        "label": "WBBJ",
+        "url": "https://www.wbbjtv.com/2026/12/02/jmcss-cybersecurity-incident-disrupts-technology-third-day/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "college-board",
+    "name": "College Board",
+    "sector": "Shared platform",
+    "place": "SAT and CSS Profile accounts nationwide",
+    "country": "United States",
+    "state": "Nationwide",
+    "date": "2026-11-26",
+    "dateApprox": false,
+    "type": "access",
+    "impacts": [
+      "data",
+      "outage"
+    ],
+    "summary": "College Board says unauthorized activity, first noticed around Thanksgiving through unexpected password changes, reached systems used to create accounts and submit CSS Profile financial aid applications. Basic account details such as names and email addresses of some users were accessed, and a linked breach at a vendor holding financial aid information is still being investigated. New registrations and the CSS Profile were taken offline. The organization's preliminary view is that sophisticated AI tools were involved; it has not said how many people are affected.",
+    "sources": [
+      {
+        "label": "College Board",
+        "url": "https://newsroom.collegeboard.org/securityupdate"
+      },
+      {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/college-board-cyberattack-css-profile/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "manchester-public-schools",
+    "name": "Manchester Public Schools",
+    "sector": "K-12",
+    "place": "Manchester, Connecticut",
+    "country": "United States",
+    "state": "Connecticut",
+    "date": "2026-11-21",
+    "dateApprox": false,
+    "type": "access",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "After a TikTok video appeared to show someone getting into files on a Board of Education server, the district disconnected the server and began working with police. It has not said when the access happened, which files were involved or whether anything was copied.",
+    "sources": [
+      {
+        "label": "CT Insider via Yahoo",
+        "url": "https://www.yahoo.com/news/us/articles/tiktok-video-reveals-data-breach-135302109.html"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/manchester-public-schools-connecticut-server-cyber-incident/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "wilmington-school-district-209-u",
+    "name": "Wilmington School District 209-U",
+    "sector": "K-12",
+    "place": "Wilmington, Illinois",
+    "country": "United States",
+    "state": "Illinois",
+    "date": "2026-11-17",
+    "dateApprox": false,
+    "type": "ransom",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "The district reported a ransomware attack that it said may have involved a data breach. District laptops and other Windows devices were suspended, while internet access and Chromebooks stayed usable and classes were expected to continue largely as normal. Officials were still determining whether personal information was accessed.",
+    "sources": [
+      {
+        "label": "Shaw Local",
+        "url": "https://www.shawlocal.com/wilmington-area/2026/11/18/wilmington-school-district-209-u-investigates-ransomware-attack-possible-data-breach/"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/wilmington-illinois-schools-ransomware/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "wilmington-college",
+    "name": "Wilmington College",
+    "sector": "Higher ed",
+    "place": "Wilmington, Ohio",
+    "country": "United States",
+    "state": "Ohio",
+    "date": "2026-11-11",
+    "dateApprox": false,
+    "type": "other",
+    "impacts": [
+      "closure",
+      "outage"
+    ],
+    "summary": "The college closed its campus at noon on 11 November to investigate a potential network security incident, and told students and employees not to use SharePoint, OneDrive or its Jenzabar records system. Classes and most services were reported to have resumed the next day. No data exposure or attacker has been reported.",
+    "closure": "Campus closed from noon on 11 November",
+    "sources": [
+      {
+        "label": "WLWT",
+        "url": "https://www.wlwt.com/article/wilmington-college-potential-network-security-incident/74403734"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/wilmington-college-ohio-cyber-incident-campus-closure/"
+      },
+      {
+        "label": "edCircuit",
+        "url": "https://edcircuit.com/cyberattacks-in-education-november-2026/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "old-dominion-university",
+    "name": "Old Dominion University",
+    "sector": "Higher ed",
+    "place": "Norfolk, Virginia",
+    "country": "United States",
+    "state": "Virginia",
+    "date": "2026-10-24",
+    "dateApprox": false,
+    "type": "breach",
+    "impacts": [
+      "data",
+      "outage",
+      "extortion"
+    ],
+    "summary": "The university learned around 24 October of possible data theft from a survey and event RSVP tool, which it took offline. Responses and attachments may have included names, addresses or dates of birth, and it says the incident was limited to that one application. Separately, the Qilin ransomware group listed the university on its leak site on 23 November; that claim is unverified and the university has not linked it to this incident.",
+    "actor": "Qilin (claimed; not linked by the university)",
+    "sources": [
+      {
+        "label": "Massachusetts AG breach notice",
+        "url": "https://www.mass.gov/doc/2026-2048-old-dominion-university/download"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/old-dominion-university-survey-rsvp-cyber-incident-virginia/"
+      },
+      {
+        "label": "BreachNews",
+        "url": "https://breachnews.com/ransomware/qilin-ransomware-old-dominion-university-claim/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "turnitin",
+    "name": "Turnitin",
+    "sector": "Shared platform",
+    "place": "Academic integrity platforms used worldwide",
+    "country": "Worldwide",
+    "date": "2026-10-01",
+    "dateApprox": false,
+    "type": "vendor",
+    "impacts": [
+      "data"
+    ],
+    "summary": "Turnitin says attackers exploited application vulnerabilities to access systems behind Similarity, SimCheck, iThenticate and Feedback Studio between 1 October and 23 November. Names and email addresses of some users may have been accessed, and the company says it has no indication student papers were. The University of Colorado Boulder says Turnitin confirmed it is among the affected institutions; institution-level details are due by 14 December.",
+    "sources": [
+      {
+        "label": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+      },
+      {
+        "label": "CU Boulder OIT",
+        "url": "https://oit.colorado.edu/news/update-turnitin-security-incident"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-03",
+    "updatedAt": "2026-12-03"
+  },
+  {
     "id": "meadows-valley-school-district",
     "name": "Meadows Valley School District",
     "sector": "K-12",
@@ -39,7 +287,7 @@
       "closure",
       "outage"
     ],
-    "summary": "The district announced a cybersecurity incident on 15 November that disrupted its technology systems, including phones and internet, and closed all schools on Monday 16 November. Classes resumed on 17 November. The district later said the cause was malware and that it has seen no evidence personal data was taken. The Ohio Cyber Reserve is helping investigate, and some technology stayed limited during recovery.",
+    "summary": "The district announced a cybersecurity incident on 15 November that disrupted its technology systems, including phones and internet, and closed all schools on Monday 16 November. Classes resumed on 17 November. The district later said the cause was malware and that it has seen no evidence personal data was taken. The Ohio Cyber Reserve is helping investigate, and some technology stayed limited during recovery. The Gentlemen ransomware group has since claimed the attack; the claim is unverified.",
     "closure": "1 school day",
     "sources": [
       {
@@ -53,11 +301,20 @@
       {
         "label": "Cleveland 19",
         "url": "https://www.cleveland19.com/2026/11/19/stark-county-school-district-says-malware-caused-cyber-incident/"
+      },
+      {
+        "label": "Comparitech",
+        "url": "https://www.comparitech.com/news/ransomware-roundup-november-2026/"
+      },
+      {
+        "label": "Breachsense",
+        "url": "https://www.breachsense.com/breaches/perry-local-school-district-data-breach/"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-11-21",
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-12-03",
+    "actor": "The Gentlemen (claimed)"
   },
   {
     "id": "michigan-state-university",
@@ -254,17 +511,22 @@
       "closure",
       "outage"
     ],
-    "summary": "A threat found on the district network led it to stop using computers and cancel classes at all three schools. Families were told to delete suspicious emails that looked like they came from the district.",
+    "summary": "A threat found on the district network led it to stop using computers and cancel classes at all three schools. Families were told to delete suspicious emails that looked like they came from the district. The Interlock ransomware group has since claimed the attack and says it took 200 GB of data; this is unverified.",
     "closure": "Classes canceled, due to resume 16 Nov",
     "sources": [
       {
         "label": "DataBreaches.net",
         "url": "https://databreaches.net/2026/11/11/cyber-threat-prompts-new-plymouth-school-district-in-idaho-to-cancel-classes/"
+      },
+      {
+        "label": "Comparitech",
+        "url": "https://www.comparitech.com/news/ransomware-roundup-november-2026/"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-11-11",
-    "updatedAt": "2026-11-11"
+    "updatedAt": "2026-12-03",
+    "actor": "Interlock (claimed)"
   },
   {
     "id": "vanderbilt",

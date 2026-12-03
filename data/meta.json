@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-02T10:55:00Z",
+  "lastRunAt": "2026-12-03T10:58:00Z",
   "lastRunStatus": "ok",
-  "lastRunSummary": "Routine check: ran about 15 US searches (district, ransomware closures, breach notices, outages, university, college, community college, leak-site claims, regional, plus follow-ups on Vanderbilt, Michigan State, Battle Creek and the other unconfirmed records); no new in-window US incidents and no new developments on existing records. Hits such as Springfield MA, Slate Valley VT, Perry Local, Freehold Township and Kearney predate the window or are already tracked/stale.",
+  "lastRunSummary": "Added 8 US incidents, including a cyberattack in Waterbury (Connecticut) schools, an ongoing disruption in Jackson-Madison County (Tennessee), breaches at College Board and Turnitin, and a missed 11 November campus closure at Wilmington College (Ohio). Ransomware groups have now claimed the Perry Local and New Plymouth attacks.",
   "coverageStart": "2026-01-01"
 }

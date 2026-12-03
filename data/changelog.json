@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-03",
+    "summary": "Added 8 US incidents, including a cyberattack in Waterbury (Connecticut) schools, an ongoing disruption in Jackson-Madison County (Tennessee), breaches at College Board and Turnitin, and a missed 11 November campus closure at Wilmington College (Ohio). Ransomware groups have now claimed the Perry Local and New Plymouth attacks.",
+    "added": [
+      "waterbury-public-schools",
+      "jackson-madison-county-school-system",
+      "college-board",
+      "manchester-public-schools",
+      "wilmington-school-district-209-u",
+      "wilmington-college",
+      "old-dominion-university",
+      "turnitin"
+    ],
+    "updated": [
+      "perry-local-schools",
+      "new-plymouth"
+    ]
+  },
+  {
     "date": "2026-11-25",
     "summary": "Medinah School District 11 (Illinois) is now confirmed: the district's own breach notice filed with the Massachusetts attorney general says a recent incident may have affected personal information. No new US incidents found.",
     "added": [],
