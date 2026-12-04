@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-04",
+    "summary": "Added 2 incidents: an attempted intrusion at Cleveland ISD (Texas) and a server incident at Indiana Area School District (Pennsylvania). Michigan State's record now reflects its 16 November statement that some personal information was potentially exposed, and Jackson-Madison County and College Board have new details.",
+    "added": [
+      "cleveland-independent-school-district",
+      "indiana-area-school-district"
+    ],
+    "updated": [
+      "michigan-state-university",
+      "jackson-madison-county-school-system",
+      "college-board"
+    ]
+  },
+  {
     "date": "2026-12-03",
     "summary": "Added 8 US incidents, including a cyberattack in Waterbury (Connecticut) schools, an ongoing disruption in Jackson-Madison County (Tennessee), breaches at College Board and Turnitin, and a missed 11 November campus closure at Wilmington College (Ohio). Ransomware groups have now claimed the Perry Local and New Plymouth attacks.",
     "added": [

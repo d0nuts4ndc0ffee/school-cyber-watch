@@ -1,5 +1,67 @@
 [
   {
+    "id": "cleveland-independent-school-district",
+    "name": "Cleveland Independent School District",
+    "sector": "K-12",
+    "place": "Cleveland, Texas",
+    "country": "United States",
+    "state": "Texas",
+    "date": "2026-11-19",
+    "dateApprox": false,
+    "type": "other",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "The district reported an attempted cybersecurity intrusion and restricted network and technology access after spotting suspicious activity. Schools stayed open, but visitor access was limited because the electronic visitor management system was down. No successful intrusion or data theft has been confirmed.",
+    "sources": [
+      {
+        "label": "FOX 26 Houston",
+        "url": "https://www.fox26houston.com/news/cleveland-isd-reports-network-issue-visitor-management-system-impacted"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/cleveland-isd-texas-cyber-intrusion/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-04",
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "indiana-area-school-district",
+    "name": "Indiana Area School District",
+    "sector": "K-12",
+    "place": "Indiana, Pennsylvania",
+    "country": "United States",
+    "state": "Pennsylvania",
+    "date": "2026-10-04",
+    "dateApprox": true,
+    "type": "other",
+    "impacts": [
+      "outage",
+      "extortion"
+    ],
+    "summary": "In early October the district said a cybersecurity incident had affected a local server, and warned that classroom desktop computers were likely to be unavailable, with students asked to bring Chromebooks. It said it had no indication that student, staff or financial data in its separately hosted systems was compromised. The Interlock ransomware group later claimed to have taken district records; that claim is unverified.",
+    "actor": "Interlock (claimed)",
+    "sources": [
+      {
+        "label": "Indiana Area School District notices",
+        "url": "https://www.iasd.cc/live-feed"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/indiana-area-district-cyber-incident/"
+      },
+      {
+        "label": "DeXpose (Interlock claim)",
+        "url": "https://www.dexpose.io/interlock-ransomware-attack-on-indiana-area-school-district/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-04",
+    "updatedAt": "2026-12-04"
+  },
+  {
     "id": "waterbury-public-schools",
     "name": "Waterbury Public Schools",
     "sector": "K-12",
@@ -51,16 +113,24 @@
     "impacts": [
       "outage"
     ],
-    "summary": "The district says a cybersecurity incident has disrupted its local network, internet connectivity and locally hosted services; reports of problems began on 29 November. Cloud services are still working and schools remain in session. The district initially said it had no indication data was compromised, and says the investigation is continuing.",
+    "summary": "The district says a cybersecurity incident has disrupted its local network, internet connectivity and locally hosted services for about 13,000 students as well as staff; reports of problems began on 29 November. Cloud services are still working and schools remain in session, though state end-of-course exams may be rescheduled. The school board chair said staff unplugged the servers and contacted the Tennessee Bureau of Investigation and the district's insurer. The cause has not been confirmed, and the investigation is continuing.",
     "sources": [
       {
         "label": "WBBJ",
         "url": "https://www.wbbjtv.com/2026/12/02/jmcss-cybersecurity-incident-disrupts-technology-third-day/"
+      },
+      {
+        "label": "WBBJ (servers unplugged, TBI contacted)",
+        "url": "https://www.wbbjtv.com/2026/12/04/jmcss-cybersecurity-incident-disrupts-district-services/"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/jackson-madison-county-tennessee-schools-cyber-incident/"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-03",
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "college-board",
@@ -76,7 +146,7 @@
       "data",
       "outage"
     ],
-    "summary": "College Board says unauthorized activity, first noticed around Thanksgiving through unexpected password changes, reached systems used to create accounts and submit CSS Profile financial aid applications. Basic account details such as names and email addresses of some users were accessed, and a linked breach at a vendor holding financial aid information is still being investigated. New registrations and the CSS Profile were taken offline. The organization's preliminary view is that sophisticated AI tools were involved; it has not said how many people are affected.",
+    "summary": "College Board says unauthorized activity, first noticed around Thanksgiving through unexpected password changes, reached systems used to create accounts and submit CSS Profile financial aid applications. Basic account details such as names and email addresses of some users were accessed, and a linked breach at a vendor holding financial aid information is still being investigated. New registrations and the CSS Profile were taken offline. The organization's preliminary view is that sophisticated AI tools were involved; it has not said how many people are affected. As of 3 December the CSS Profile was still offline with no restoration date, and a spokesperson told Money the incident has the markings of an AI agent attack framework.",
     "sources": [
       {
         "label": "College Board",
@@ -89,11 +159,15 @@
       {
         "label": "DysruptionHub",
         "url": "https://dysruptionhub.com/college-board-cyberattack-css-profile/"
+      },
+      {
+        "label": "Money (CSS Profile still offline)",
+        "url": "https://money.com/college-board-hack-css-profile/"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-03",
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "manchester-public-schools",
@@ -325,11 +399,12 @@
     "state": "Michigan",
     "date": "2026-10-01",
     "dateApprox": false,
-    "type": "access",
+    "type": "breach",
     "impacts": [
+      "data",
       "extortion"
     ],
-    "summary": "On 1 October the university told students, faculty and staff about suspicious activity and forced everyone to reset their NetID password, describing it as a possible credential compromise. It says it has found no evidence that its central login directory was breached or that personal data was stolen, and no outages or closures were reported. In early November the BYOD ransomware group listed the university on its leak site, claiming data on 1.3 million current and former students; this is unverified, and it is not established that the claim relates to the October incident.",
+    "summary": "On 1 October the university reported suspicious activity and forced a campus-wide NetID password reset. In early November the BYOD ransomware group listed it on its leak site with claims of more than a million records, and on 16 November the university said contact and demographic information for some current and former students and employees was potentially exposed. It has given no total, and it is not established that this relates to the October activity. By 1 December the group had posted a new download listing, which is unverified, and three proposed federal class actions had been voluntarily dismissed without prejudice.",
     "actor": "BYOD ransomware group (claimed)",
     "sources": [
       {
@@ -339,11 +414,19 @@
       {
         "label": "WWMT / ABC News 4",
         "url": "https://abcnews4.com/news/nation-world/ransomware-group-claims-theft-of-data-tied-to-13m-spartans-as-msu-investigates"
+      },
+      {
+        "label": "MSU cybersecurity update (16 Nov)",
+        "url": "https://tech.msu.edu/news/2026/11/msu-cybersecurity-update/"
+      },
+      {
+        "label": "WZZM via Yahoo (renewed claims, lawsuits dropped)",
+        "url": "https://www.yahoo.com/news/us/articles/hackers-renew-claims-massive-msu-175032472.html"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-11-19",
-    "updatedAt": "2026-11-19"
+    "updatedAt": "2026-12-04"
   },
   {
     "id": "ridgway-school-district-r-2",
