@@ -1,5 +1,32 @@
 [
   {
+    "id": "carmel-catholic-high-school",
+    "name": "Carmel Catholic High School",
+    "sector": "K-12",
+    "place": "Mundelein, Illinois",
+    "country": "United States",
+    "state": "Illinois",
+    "date": "2026-12-02",
+    "dateApprox": false,
+    "type": "ransom",
+    "impacts": [
+      "closure",
+      "outage"
+    ],
+    "summary": "The private high school reported suspicious activity detected on 2 December, brought in outside incident response specialists and cancelled classes for Monday 7 December. A photo of a school screen published by a local outlet showed a message saying the system had been blocked by Qilin ransomware, though the school's own statement did not mention ransomware. A student reported that Wi-Fi, bells and the student portal were down. The school is still determining whether student or employee information was involved.",
+    "closure": "Classes cancelled 7 December",
+    "actor": "Qilin (named in an on-screen message; not confirmed by the school)",
+    "sources": [
+      {
+        "label": "Lake and McHenry County Scanner",
+        "url": "https://www.lakemchenryscanner.com/2026/12/04/hackers-target-carmel-catholic-high-school-in-mundelein-with-ransomware-school-cancels-classes-as-it-investigates/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-05",
+    "updatedAt": "2026-12-05"
+  },
+  {
     "id": "cleveland-independent-school-district",
     "name": "Cleveland Independent School District",
     "sector": "K-12",
@@ -109,11 +136,12 @@
     "state": "Tennessee",
     "date": "2026-11-29",
     "dateApprox": false,
-    "type": "other",
+    "type": "ransom",
     "impacts": [
-      "outage"
+      "outage",
+      "extortion"
     ],
-    "summary": "The district says a cybersecurity incident has disrupted its local network, internet connectivity and locally hosted services for about 13,000 students as well as staff; reports of problems began on 29 November. Cloud services are still working and schools remain in session, though state end-of-course exams may be rescheduled. The school board chair said staff unplugged the servers and contacted the Tennessee Bureau of Investigation and the district's insurer. The cause has not been confirmed, and the investigation is continuing.",
+    "summary": "A cybersecurity incident has disrupted the district's local network, internet connectivity and locally hosted services for about 13,000 students as well as staff; reports of problems began on 29 November. Cloud services kept working and schools stayed open, though state end-of-course exams may be rescheduled. At a 3 December meeting the school board chair called it a ransom attack and had earlier said staff unplugged the servers and contacted the Tennessee Bureau of Investigation and the district's insurer. On 4 December the Interlock ransomware group listed the district on its leak site and claimed to have stolen personal data of students, parents and vendors; that claim is unverified.",
     "sources": [
       {
         "label": "WBBJ",
@@ -126,11 +154,20 @@
       {
         "label": "DysruptionHub",
         "url": "https://dysruptionhub.com/jackson-madison-county-tennessee-schools-cyber-incident/"
+      },
+      {
+        "label": "WBBJ (board chair calls it a ransom attack)",
+        "url": "https://www.wbbjtv.com/2026/12/05/jmcss-cybersecurity-incident-enters-day-4-referred-ransom/"
+      },
+      {
+        "label": "Ransomware.live (Interlock claim)",
+        "url": "https://www.ransomware.live/id/SmFja3Nvbi1NYWRpc29uIENvdW50eSBTY2hvb2xzQGludGVybG9jaw"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-03",
-    "updatedAt": "2026-12-04"
+    "updatedAt": "2026-12-05",
+    "actor": "Interlock (claimed)"
   },
   {
     "id": "college-board",
@@ -471,18 +508,22 @@
     "impacts": [
       "outage"
     ],
-    "summary": "The district shut down its computer systems on 11 November to investigate a possible network compromise, and told families they would stay offline for the near future. Outside investigators were due on site on 12 November. Classes are continuing, and the district has not said whether any data was accessed or who is behind the incident.",
+    "summary": "The district shut down its computer systems on 11 November to investigate a possible network compromise and brought in outside investigators. About three weeks later the systems were still off with no restoration timetable, and the Louisiana State Police cyber crime unit was investigating. Classes continued. The district has said it has no evidence that its data has been or will be misused, and no attacker has been named.",
     "people": 9000,
     "peopleNote": "students enrolled across 27 schools",
     "sources": [
       {
         "label": "DysruptionHub",
         "url": "https://dysruptionhub.com/acadia-parish-louisiana-schools-cyber-shutdown/"
+      },
+      {
+        "label": "KPLC (systems still down)",
+        "url": "https://kplctv.com/2026/12/04/acadia-parish-schools-computer-systems-remain-down"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-11-14",
-    "updatedAt": "2026-11-14"
+    "updatedAt": "2026-12-05"
   },
   {
     "id": "barbour-county-schools",

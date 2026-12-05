@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-04T10:57:56Z",
+  "lastRunAt": "2026-12-05T10:58:05Z",
   "lastRunStatus": "ok",
-  "lastRunSummary": "Added 2 incidents: an attempted intrusion at Cleveland ISD (Texas) and a server incident at Indiana Area School District (Pennsylvania). Michigan State's record now reflects its 16 November statement that some personal information was potentially exposed, and Jackson-Madison County and College Board have new details.",
+  "lastRunSummary": "Added Carmel Catholic High School (Mundelein, Illinois), which cancelled classes for 7 December after a suspected ransomware attack. Jackson-Madison County's board chair has called its incident a ransom attack and Interlock now claims it; Acadia Parish systems remain down.",
   "coverageStart": "2026-01-01"
 }

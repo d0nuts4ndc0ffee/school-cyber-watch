@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-05",
+    "summary": "Added Carmel Catholic High School (Mundelein, Illinois), which cancelled classes for 7 December after a suspected ransomware attack. Jackson-Madison County's board chair has called its incident a ransom attack and Interlock now claims it; Acadia Parish systems remain down.",
+    "added": [
+      "carmel-catholic-high-school"
+    ],
+    "updated": [
+      "jackson-madison-county-school-system",
+      "acadia-parish-school-system"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "summary": "Added 2 incidents: an attempted intrusion at Cleveland ISD (Texas) and a server incident at Indiana Area School District (Pennsylvania). Michigan State's record now reflects its 16 November statement that some personal information was potentially exposed, and Jackson-Madison County and College Board have new details.",
     "added": [
