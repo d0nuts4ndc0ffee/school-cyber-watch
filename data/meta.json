@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-07T10:49:17Z",
+  "lastRunAt": "2026-12-08T10:55:05Z",
   "lastRunStatus": "ok",
-  "lastRunSummary": "Routine check: about 15 US searches found no new verifiable incidents and no new developments (Carmel Catholic, Jackson-Madison County, Acadia Parish, Waterbury, Meadows Valley and Ridgway searched again). A possible Carlisle Area School District (Pennsylvania) incident could not be dated, so it was not added.",
+  "lastRunSummary": "Added Highlands School District (PA) and Glendale Community College (CA); updated Jackson-Madison County, Carmel Catholic and Community College of Beaver County. A Georgetown University report of a fall cyberattack could not be opened, so it was not added.",
   "coverageStart": "2026-01-01"
 }

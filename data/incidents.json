@@ -1,5 +1,77 @@
 [
   {
+    "id": "highlands-school-district",
+    "name": "Highlands School District",
+    "sector": "K-12",
+    "place": "Harrison Township, Pennsylvania",
+    "country": "United States",
+    "state": "Pennsylvania",
+    "date": "2026-12-03",
+    "dateApprox": false,
+    "type": "other",
+    "impacts": [
+      "closure",
+      "outage"
+    ],
+    "summary": "The district lost internet and software access on 3 December, took some systems offline and closed all schools on 4 and 7 December, then moved to remote instruction for 8 and 9 December. It has brought in outside specialists and says it will notify people if it finds that personal information was accessed or taken. It has not confirmed a cyberattack or unauthorized access.",
+    "closure": "Schools closed 4 and 7 December; remote 8–9 December",
+    "sources": [
+      {
+        "label": "WPXI",
+        "url": "https://www.wpxi.com/news/local/highlands-school-district-closes-schools-another-day-following-computer-service-disruption/K66H3K3Y55GIRC5LV3LZKTMJVU/"
+      },
+      {
+        "label": "WTAE",
+        "url": "https://www.wtae.com/article/highlands-school-district-closed-after-technology-issue/74629661"
+      },
+      {
+        "label": "WPXI (remote instruction)",
+        "url": "https://www.wpxi.com/news/local/highlands-school-district-operating-remote-instruction-tuesday-wednesday/6RL7BGCWORCEDPWC7JRWELHLVE/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-08",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "glendale-community-college",
+    "name": "Glendale Community College",
+    "sector": "Higher ed",
+    "place": "Glendale, California",
+    "country": "United States",
+    "state": "California",
+    "date": "2026-06-16",
+    "dateApprox": false,
+    "type": "breach",
+    "impacts": [
+      "data",
+      "extortion"
+    ],
+    "summary": "The college was alerted on 16 June to a security incident and says student record data was potentially copied, possibly including Social Security, driver's license or passport numbers and financial aid or health information. The ShinyHunters group claimed the theft and reportedly published data after its deadline passed. Have I Been Pwned later listed 793,925 unique email addresses from the data, which is not a count of people confirmed affected; the college has given no total.",
+    "actor": "ShinyHunters (claimed)",
+    "sources": [
+      {
+        "label": "Glendale Community College notice",
+        "url": "https://www.glendale.edu/cybersecurity"
+      },
+      {
+        "label": "Notice filed with California Attorney General",
+        "url": "https://oag.ca.gov/system/files/CA%20AG_Glendale_Website%20notice.pdf"
+      },
+      {
+        "label": "BreachNews",
+        "url": "https://breachnews.com/breaches/shinyhunters-publishes-alleged-glendale-community-college-data-after-extortion-deadline/"
+      },
+      {
+        "label": "Have I Been Pwned",
+        "url": "https://haveibeenpwned.com/Breach/GlendaleCommunityCollege"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-08",
+    "updatedAt": "2026-12-08"
+  },
+  {
     "id": "carmel-catholic-high-school",
     "name": "Carmel Catholic High School",
     "sector": "K-12",
@@ -13,18 +85,22 @@
       "closure",
       "outage"
     ],
-    "summary": "The private high school reported suspicious activity detected on 2 December, brought in outside incident response specialists and cancelled classes for Monday 7 December. A photo of a school screen published by a local outlet showed a message saying the system had been blocked by Qilin ransomware, though the school's own statement did not mention ransomware. A student reported that Wi-Fi, bells and the student portal were down. The school is still determining whether student or employee information was involved.",
+    "summary": "The private high school reported suspicious activity detected on 2 December, brought in outside incident response specialists and cancelled classes for Monday 7 December. A photo of a school screen published by a local outlet showed a message saying the system had been blocked by Qilin ransomware, though the school's own statement did not mention ransomware. A student reported that Wi-Fi, bells and the student portal were down. The school is still determining whether student or employee information was involved. Classes were set to resume on 8 December while the investigation continued.",
     "closure": "Classes cancelled 7 December",
     "actor": "Qilin (named in an on-screen message; not confirmed by the school)",
     "sources": [
       {
         "label": "Lake and McHenry County Scanner",
         "url": "https://www.lakemchenryscanner.com/2026/12/04/hackers-target-carmel-catholic-high-school-in-mundelein-with-ransomware-school-cancels-classes-as-it-investigates/"
+      },
+      {
+        "label": "CBS Chicago (classes resuming)",
+        "url": "https://www.cbsnews.com/chicago/news/carmel-catholic-high-school-classes-resume-cyberattack/"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-05",
-    "updatedAt": "2026-12-05"
+    "updatedAt": "2026-12-08"
   },
   {
     "id": "cleveland-independent-school-district",
@@ -139,9 +215,10 @@
     "type": "ransom",
     "impacts": [
       "outage",
-      "extortion"
+      "extortion",
+      "data"
     ],
-    "summary": "A cybersecurity incident has disrupted the district's local network, internet connectivity and locally hosted services for about 13,000 students as well as staff; reports of problems began on 29 November. Cloud services kept working and schools stayed open, though state end-of-course exams may be rescheduled. At a 3 December meeting the school board chair called it a ransom attack and had earlier said staff unplugged the servers and contacted the Tennessee Bureau of Investigation and the district's insurer. On 4 December the Interlock ransomware group listed the district on its leak site and claimed to have stolen personal data of students, parents and vendors; that claim is unverified.",
+    "summary": "A cybersecurity incident has disrupted the district's local network, internet connectivity and locally hosted services for about 13,000 students as well as staff; reports of problems began on 29 November. Cloud services kept working and schools stayed open, though state end-of-course exams may be rescheduled. At a 3 December meeting the school board chair called it a ransom attack and had earlier said staff unplugged the servers and contacted the Tennessee Bureau of Investigation and the district's insurer. On 4 December the Interlock ransomware group listed the district on its leak site and claimed to have stolen personal data of students, parents and vendors; that claim is unverified. WBBJ reported on 7 December that Superintendent Marlon King confirmed in a 5 December message that confidential data had been released; the district is still working out what was exposed and who is affected.",
     "sources": [
       {
         "label": "WBBJ",
@@ -162,11 +239,15 @@
       {
         "label": "Ransomware.live (Interlock claim)",
         "url": "https://www.ransomware.live/id/SmFja3Nvbi1NYWRpc29uIENvdW50eSBTY2hvb2xzQGludGVybG9jaw"
+      },
+      {
+        "label": "WBBJ (data release confirmed)",
+        "url": "https://www.wbbjtv.com/2026/12/08/cybersecurity-expert-explains-risks-following-school-district-ransomware-attack/"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-03",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-08",
     "actor": "Interlock (claimed)"
   },
   {
@@ -1007,9 +1088,10 @@
     "impacts": [
       "closure",
       "outage",
-      "extortion"
+      "extortion",
+      "data"
     ],
-    "summary": "An attack encrypted college data and cut access to grades, transcripts and financial records. The campus closed, and in-person classes resumed on 30 March. Interlock claimed 780 GB of stolen data.",
+    "summary": "An attack encrypted college data and cut access to grades, transcripts and financial records. The campus closed, and in-person classes resumed on 30 March. Interlock claimed 780 GB of stolen data. In breach letters dated 9 November, the college said it determined on 5 October that files containing personal information had been obtained by an unauthorized party who had access from 16 January to 9 March.",
     "closure": "In-person classes out until 30 Mar",
     "actor": "Interlock (claimed)",
     "sources": [
@@ -1020,11 +1102,15 @@
       {
         "label": "CCBC notice",
         "url": "https://ccbc.edu/?p=4025"
+      },
+      {
+        "label": "Breach letter filed with Massachusetts",
+        "url": "https://www.mass.gov/doc/2026-1964-the-community-college-of-beaver-county/download"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-11-11",
-    "updatedAt": "2026-11-11"
+    "updatedAt": "2026-12-08"
   },
   {
     "id": "lccc",
