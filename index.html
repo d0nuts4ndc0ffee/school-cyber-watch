@@ -14,16 +14,18 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A0E14">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/Inter-Regular.woff" as="font" type="font/woff" crossorigin>
 <style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/Inter-Regular.woff") format("woff")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/Inter-Medium.woff") format("woff")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/Inter-SemiBold.woff") format("woff")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/Inter-Bold.woff") format("woff")}
 :root{
   --bg:#F5F7FA; --surface:#FFFFFF; --raise:#F0F3F7; --ink:#0F172A; --muted:#64748B; --faint:#94A3B8; --line:#E3E8EF;
   --accent:#0284C7; --accent-soft:color-mix(in srgb,#0284C7 10%,transparent); --gold:#D99A00;
   --t-ransom:#DC2626; --t-breach:#7C3AED; --t-access:#2563EB; --t-vendor:#D97706; --t-other:#64748B;
   --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
   --r:12px; color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
