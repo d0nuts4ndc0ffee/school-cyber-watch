@@ -1,5 +1,31 @@
 [
   {
+    "id": "harris-education-solutions",
+    "name": "Harris Education Solutions",
+    "sector": "Shared platform",
+    "place": "Niagara Falls, New York",
+    "country": "United States",
+    "state": "Nationwide",
+    "date": "2026-12-04",
+    "dateApprox": false,
+    "type": "vendor",
+    "impacts": [
+      "data"
+    ],
+    "summary": "Harris Education Solutions, a K-12 software company covering curriculum, assessment and student-performance reporting, has told regulators about a data breach. A breach-tracking site says a filing with the Texas attorney general on 4 December lists at least 674 Texas residents, with names, Social Security numbers, ID numbers and dates of birth involved. The date of the intrusion, the total number of people affected and which districts were hit have not been disclosed. The date shown is the filing date, and the details come from a secondary report not yet checked against the filing.",
+    "people": 674,
+    "peopleNote": "Texas residents listed in an attorney general filing; nationwide total not reported",
+    "sources": [
+      {
+        "label": "Claim Depot (Texas AG filing report)",
+        "url": "https://www.claimdepot.com/data-breach/harris-education-solutions-2026-12"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
     "id": "highlands-school-district",
     "name": "Highlands School District",
     "sector": "K-12",

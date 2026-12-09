@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-09",
+    "summary": "Added Harris Education Solutions, a K-12 software vendor that reported a data breach to state regulators, including at least 674 Texas residents. No new developments found for other tracked incidents.",
+    "added": [
+      "harris-education-solutions"
+    ],
+    "updated": []
+  },
+  {
     "date": "2026-12-08",
     "summary": "Added 2 incidents: Highlands School District (Pennsylvania), closed 4 and 7 December by a computer disruption, and a June data breach at Glendale Community College (California). Jackson-Madison County has reportedly confirmed a data release, and Community College of Beaver County has disclosed that files with personal information were taken.",
     "added": [
