@@ -1,0 +1,3 @@
+us-states.json: US state outlines, pre-projected (Albers USA) for the map on index.html.
+Source: us-states.json from the folium project (MIT licence), based on US Census Bureau boundaries.
+https://github.com/python-visualization/folium/blob/main/examples/data/us-states.json

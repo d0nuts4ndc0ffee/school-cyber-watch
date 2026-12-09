@@ -83,21 +83,41 @@ h2{font-size:15px;font-weight:600;letter-spacing:-.01em;margin:0}
 /* Card */
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
 
-/* Timeline */
-.tl{padding:14px 18px 8px}
-.tl-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:center}
-.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--muted)}
-.legend i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--t);margin-right:6px}
-.tl-plot{position:relative;margin-top:10px;border-bottom:1px solid var(--line)}
-.tl-dot{position:absolute;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;border:0;background:var(--t);padding:0;cursor:pointer;transition:transform .15s,opacity .15s}
-.tl-dot:hover{transform:scale(1.4)}
-.tl-dot.dim{opacity:.15}
-.tl-dot.sel{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--accent)}
-.tl-dot.hollow{background:transparent;border:1.5px solid var(--t)}
-.tl-grid{position:absolute;top:0;bottom:0;width:1px;background:var(--line);opacity:.7}
-.tl-now{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed var(--accent)}
-.tl-axis{position:relative;height:22px;font:400 11px/22px var(--mono);color:var(--faint)}
-.tl-axis span{position:absolute;padding-left:4px;white-space:nowrap}
+/* Map */
+.mapcard{padding:16px 18px}
+.map-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 16px}
+.map-head p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.scale{display:flex;align-items:center;gap:4px;font-size:11px;color:var(--faint)}
+.scale i{width:18px;height:8px;border-radius:2px}
+.map-grid{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:24px;align-items:center;margin-top:8px}
+.map-wrap{position:relative}
+#usmap{width:100%;height:auto;display:block;overflow:visible}
+.st{stroke:var(--surface);stroke-width:1.2;stroke-linejoin:round;transition:fill .25s,opacity .2s}
+.st,.dc{fill:var(--raise)}
+[data-l="1"]{fill:color-mix(in srgb,var(--accent) 30%,var(--raise))}
+[data-l="2"]{fill:color-mix(in srgb,var(--accent) 50%,var(--raise))}
+[data-l="3"]{fill:color-mix(in srgb,var(--accent) 72%,var(--raise))}
+[data-l="4"]{fill:var(--accent)}
+.st.on,.dc.on{cursor:pointer}
+.st.on:hover,.dc.on:hover{fill:color-mix(in srgb,var(--accent) 85%,var(--ink))}
+.st.sel,.dc.sel{stroke:var(--ink);stroke-width:2.4}
+#usmap.filtered .st:not(.sel),#usmap.filtered .dc:not(.sel){opacity:.45}
+.dc{stroke:var(--surface);stroke-width:1.5}
+.ping{fill:var(--gold);pointer-events:none}
+.ring{fill:none;stroke:var(--gold);stroke-width:2;pointer-events:none;transform-box:fill-box;transform-origin:center;animation:ring 2.2s ease-out infinite}
+@keyframes ring{from{transform:scale(1);opacity:.9}to{transform:scale(4.2);opacity:0}}
+.map-tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 11px;font-size:12px;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.18);white-space:nowrap;transform:translate(-50%,calc(-100% - 12px));z-index:2}
+.map-tip b{display:block;font-size:13px}
+.map-tip span{color:var(--muted)}
+.topst{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.topst button{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;background:none;border:0;border-radius:8px;padding:6px 8px;cursor:pointer;text-align:left;font-size:13px}
+.topst button:hover,.topst button[aria-pressed="true"]{background:var(--raise)}
+.topst b{font-weight:600;font-variant-numeric:tabular-nums}
+.topst .bar{grid-column:1/-1;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.topst .bar i{display:block;height:100%;background:var(--accent);border-radius:2px}
+.map-note{font-size:12px;color:var(--muted);margin:10px 0 0;padding:0 8px}
+.map-note .ping-key{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:0}
+@media (max-width:860px){.map-grid{grid-template-columns:1fr;gap:10px}.topst{display:grid;grid-template-columns:1fr 1fr;gap:2px 8px}}
 
 /* Toolbar */
 .toolbar{position:sticky;top:56px;z-index:10;margin-top:16px;padding:10px 0;background:var(--bg)}
@@ -144,7 +164,7 @@ ul.list li+li{border-top:1px solid var(--line)}
   .toolbar{position:static}
   .row1 select{flex:1 1 0;min-width:0}
   .search{flex-basis:100%}
-  .legend{display:none}
+
   .hero{padding-top:18px}
   .live{font-size:0;gap:0}
   .cols{display:none}
@@ -215,13 +235,15 @@ footer b{color:var(--ink);font-weight:600}
     <div class="stats" aria-label="Summary" id="stats"></div>
   </section>
 
-  <section class="card tl" aria-label="Timeline of incidents">
-    <div class="tl-head">
-      <h2>Timeline</h2>
-      <div class="legend" id="legend"></div>
+  <section class="card mapcard" aria-label="Map of incidents by state">
+    <div class="map-head">
+      <div><h2>Where attacks happened</h2><p>Click a state to see its incidents.</p></div>
+      <div class="scale" aria-hidden="true">Fewer<i data-l="1" style="background:color-mix(in srgb,var(--accent) 30%,var(--raise))"></i><i style="background:color-mix(in srgb,var(--accent) 50%,var(--raise))"></i><i style="background:color-mix(in srgb,var(--accent) 72%,var(--raise))"></i><i style="background:var(--accent)"></i>More</div>
     </div>
-    <div class="tl-plot" id="plot"></div>
-    <div class="tl-axis" id="axis" aria-hidden="true"></div>
+    <div class="map-grid">
+      <div class="map-wrap" id="mapWrap"><svg id="usmap" viewBox="0 0 975 610" role="img" aria-label="Map of the United States shaded by number of incidents per state"></svg><div class="map-tip" id="mapTip" hidden></div></div>
+      <div><p class="label" style="margin-top:0">Most incidents</p><ol class="topst" id="topStates"></ol><p class="map-note" id="mapNote"></p></div>
+    </div>
   </section>
 
   <section class="toolbar" aria-label="Filters">
@@ -347,7 +369,6 @@ function renderChanges(){
 }
 
 function renderControls(){
-  $('#legend').innerHTML = Object.entries(TYPES).map(([k,v]) => `<span><i style="--t:var(--t-${k})"></i>${v.label}</span>`).join('');
   $('#typeChips').innerHTML = `<button class="chip" data-type="all">All types</button>` +
     Object.entries(TYPES).map(([k,v]) => `<button class="chip" data-type="${k}"><i style="--t:var(--t-${k})"></i>${v.label}</button>`).join('');
   $('#moreChips').innerHTML = ['all','K-12','Higher ed','Shared platform'].map(s =>
@@ -368,47 +389,6 @@ function syncChips(){
   document.querySelectorAll('[data-sector]').forEach(b => b.setAttribute('aria-pressed', b.dataset.sector === state.sector));
   $('#closureChip')?.setAttribute('aria-pressed', state.closure);
   $('#unconfChip')?.setAttribute('aria-pressed', state.unconf);
-}
-
-function months(){
-  const start = ts(META.coverageStart || '2026-01-01');
-  const now = new Date(ts(TODAY));
-  const s = new Date(start), out = [];
-  for (let y = s.getUTCFullYear(), m = s.getUTCMonth(); Date.UTC(y,m,1) <= now; m++){ if (m > 11){ m = 0; y++; } out.push(Date.UTC(y,m,1)); }
-  return out;
-}
-
-function renderTimeline(match){
-  const plot = $('#plot'), axis = $('#axis');
-  const W = plot.clientWidth || 600;
-  const nb = Math.max(12, Math.floor(W / 17));
-  const ms = months();
-  const t0 = ms[0];
-  const last = new Date(ms[ms.length-1]);
-  const t1 = Date.UTC(last.getUTCFullYear(), last.getUTCMonth()+1, 1);
-  const frac = t => (t - t0) / (t1 - t0);
-  const stacks = {};
-  let maxStack = 1, html = '';
-  ms.forEach(t => { html += `<span class="tl-grid" style="left:${frac(t)*100}%"></span>`; });
-  html += `<span class="tl-now" style="left:${Math.min(100, frac(ts(TODAY))*100)}%" title="Today"></span>`;
-  [...DATA].filter(r => ts(r.date) >= t0).sort((a,b) => ts(a.date) - ts(b.date)).forEach(r => {
-    const b = Math.min(nb - 1, Math.floor(frac(ts(r.date)) * nb));
-    const i = stacks[b] = (stacks[b] || 0) + 1;
-    maxStack = Math.max(maxStack, i);
-    const cls = (match.has(r.id) ? '' : ' dim') + (r.id === state.sel ? ' sel' : '') + (r.status === 'unconfirmed' ? ' hollow' : '');
-    html += `<button class="tl-dot${cls}" data-id="${esc(r.id)}" style="--t:var(--t-${r.type});left:${(b+.5)/nb*100}%;bottom:${6 + (i-1)*16}px" title="${esc(r.name)}, ${dateShort(r)}" aria-label="${esc(r.name)}, ${TYPES[r.type].label}, ${dateShort(r)}"></button>`;
-  });
-  plot.style.height = (16 + maxStack*16) + 'px';
-  plot.innerHTML = html;
-  const every = Math.max(1, Math.ceil(ms.length * 34 / W));
-  const short = W / ms.length < 30;
-  axis.innerHTML = ms.map((t,i) => {
-    if (i % every) return '';
-    const d = new Date(t);
-    let lab = short ? fmtMonth.format(t).slice(0,1) : fmtMonth.format(t).slice(0,3);
-    if (d.getUTCMonth() === 0 && i > 0) lab = String(d.getUTCFullYear());
-    return `<span style="left:${frac(t)*100}%">${lab}</span>`;
-  }).join('');
 }
 
 function recordHTML(r){
@@ -462,7 +442,7 @@ function render(){
     const li = list.querySelector(`.row[data-id="${CSS.escape(state.sel)}"]`)?.parentElement;
     if (li) li.appendChild(record);
   }
-  renderTimeline(match);
+  renderMap();
 }
 
 function clearFilters(){
@@ -487,7 +467,7 @@ document.addEventListener('click', e => {
   else if (t.id === 'closureChip'){ state.closure = !state.closure; render(); }
   else if (t.id === 'unconfChip'){ state.unconf = !state.unconf; render(); }
   else if (t.classList.contains('row')){ const id = t.dataset.id, y = t.getBoundingClientRect().top; if (id === state.sel && !state.closed){ state.closed = true; render(); } else select(id); const n = document.querySelector(`.row[data-id="${CSS.escape(id)}"]`); if (n) window.scrollBy(0, n.getBoundingClientRect().top - y); }
-  else if (t.classList.contains('tl-dot')) select(t.dataset.id, true);
+  else if (t.dataset.st) pickState(t.dataset.st);
   else if (t.dataset.goto) select(t.dataset.goto, true);
   else if (t.id === 'moreLog'){ const l = $('#log'); l.classList.toggle('all'); t.textContent = l.classList.contains('all') ? 'Show fewer updates' : 'Show earlier updates'; }
   else if (t.id === 'clearBtn'){ clearFilters(); render(); }
@@ -515,8 +495,68 @@ document.querySelector('.theme').addEventListener('click', e => {
 });
 syncTheme();
 $('#sort').addEventListener('change', e => { state.sort = e.target.value; render(); });
-let rz; new ResizeObserver(() => { clearTimeout(rz); rz = setTimeout(() => DATA.length && renderTimeline(new Set(filtered().map(r => r.id))), 80); }).observe($('#plot'));
 
+
+
+/* Map: states shaded by incident count for the current filters (ignoring the location filter) */
+let GEO = null;
+const level = n => !n ? 0 : n === 1 ? 1 : n <= 3 ? 2 : n <= 5 ? 3 : 4;
+function mapRows(){ const keep = state.loc; state.loc = 'us'; const rows = filtered(); state.loc = keep; return rows; }
+function pickState(name){
+  const v = 'st:' + name;
+  if (![...$('#loc').options].some(o => o.value === v)) return;
+  state.loc = state.loc === v ? 'us' : v;
+  $('#loc').value = state.loc;
+  render();
+}
+function buildMap(){
+  const svg = $('#usmap');
+  svg.innerHTML = GEO.map(g => g.d
+    ? `<path class="st" data-name="${esc(g.n)}" d="${g.d}"></path>`
+    : `<circle class="dc" data-name="${esc(g.n)}" cx="${g.p[0]}" cy="${g.p[1]}" r="8"></circle>`).join('') + '<g id="pings"></g>';
+  const tip = $('#mapTip'), wrap = $('#mapWrap');
+  svg.addEventListener('mousemove', e => {
+    const el = e.target.closest('[data-name]');
+    if (!el){ tip.hidden = true; return; }
+    const name = el.dataset.name, rows = mapRows().filter(r => r.country === 'United States' && r.state === name);
+    const last = rows.sort((a,b) => ts(b.date) - ts(a.date))[0];
+    tip.innerHTML = `<b>${esc(name)}</b>${rows.length ? `${rows.length} incident${rows.length === 1 ? '' : 's'}<br><span>Latest: ${esc(last.name)}, ${dateShort(last)}</span>` : '<span>No incidents recorded</span>'}`;
+    const box = wrap.getBoundingClientRect();
+    tip.style.left = (e.clientX - box.left) + 'px'; tip.style.top = (e.clientY - box.top) + 'px';
+    tip.hidden = false;
+  });
+  svg.addEventListener('mouseleave', () => { tip.hidden = true; });
+  svg.addEventListener('click', e => { const el = e.target.closest('[data-name]'); if (el) pickState(el.dataset.name); });
+}
+function renderMap(){
+  if (!GEO) return;
+  const rows = mapRows(), counts = {}, recent = {};
+  rows.forEach(r => {
+    if (r.country !== 'United States' || !r.state || r.state === 'Nationwide') return;
+    counts[r.state] = (counts[r.state] || 0) + 1;
+    if (ts(TODAY) - ts(r.date) <= 30 * 864e5) recent[r.state] = true;
+  });
+  const sel = state.loc.startsWith('st:') ? state.loc.slice(3) : '';
+  const svg = $('#usmap');
+  svg.classList.toggle('filtered', !!sel);
+  svg.querySelectorAll('[data-name]').forEach(el => {
+    const n = el.dataset.name, c = counts[n] || 0;
+    el.setAttribute('data-l', level(c));
+    el.classList.toggle('on', c > 0);
+    el.classList.toggle('sel', n === sel);
+  });
+  const selEl = sel && svg.querySelector(`[data-name="${CSS.escape(sel)}"]`);
+  if (selEl && selEl.tagName === 'path') svg.insertBefore(selEl, $('#pings'));
+  $('#pings').innerHTML = GEO.filter(g => recent[g.n]).map(g => { const [x,y] = g.c || g.p;
+    return `<circle class="ring" cx="${x}" cy="${y}" r="5"></circle><circle class="ping" cx="${x}" cy="${y}" r="4.5"></circle>`; }).join('');
+  const top = Object.entries(counts).sort((a,b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 5);
+  const max = top[0]?.[1] || 1;
+  $('#topStates').innerHTML = top.length ? top.map(([n,c]) => `<li><button type="button" data-st="${esc(n)}" aria-pressed="${n === sel}"><span>${esc(n)}</span><b>${c}</b><span class="bar"><i style="width:${c/max*100}%"></i></span></button></li>`).join('') : '<li class="hint">No incidents match these filters.</li>';
+  const nation = rows.filter(r => r.state === 'Nationwide' || r.country === 'Worldwide').length;
+  $('#mapNote').innerHTML = (Object.keys(recent).length ? '<span class="ping-key"></span>Incident in the last 30 days' : '') +
+    (nation ? `<br>Plus ${nation} platform breach${nation === 1 ? '' : 'es'} that hit schools nationwide (not on the map).` : '');
+}
+fetch('assets/us-states.json').then(r => r.json()).then(g => { GEO = g; buildMap(); renderMap(); }).catch(() => { $('#usmap').closest('.map-wrap').innerHTML = '<p class="hint">The map could not be loaded.</p>'; });
 
 async function load(){
   const bust = '?v=' + Date.now();
