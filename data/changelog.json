@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-11",
+    "summary": "Added Infinite Campus, the K-12 student information system vendor whose Salesforce account was breached in March 2026; ShinyHunters leaked contact data for about 137,000 school staff accounts. No new developments found for other tracked incidents.",
+    "added": [
+      "infinite-campus"
+    ],
+    "updated": []
+  },
+  {
     "date": "2026-12-09",
     "summary": "Added Harris Education Solutions, a K-12 software vendor that reported a data breach to state regulators, including at least 674 Texas residents. No new developments found for other tracked incidents.",
     "added": [

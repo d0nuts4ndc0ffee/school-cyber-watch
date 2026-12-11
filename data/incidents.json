@@ -1,5 +1,37 @@
 [
   {
+    "id": "infinite-campus",
+    "name": "Infinite Campus",
+    "sector": "Shared platform",
+    "place": "Nationwide (K-12 student information system vendor)",
+    "country": "United States",
+    "state": "Nationwide",
+    "date": "2026-03-01",
+    "dateApprox": true,
+    "type": "vendor",
+    "impacts": [
+      "data",
+      "extortion"
+    ],
+    "summary": "Attackers got into Infinite Campus's Salesforce account through an employee login in March and took contact details for school staff, such as names, emails, phone numbers, job titles and support tickets. The company, whose student information system is used by thousands of US districts, refused to deal with the extortionists and says its customer databases were not touched. ShinyHunters later posted the data on its leak site, and about 137,000 staff accounts were found in it.",
+    "people": 137000,
+    "peopleNote": "school staff accounts in the leaked data (Have I Been Pwned count)",
+    "actor": "ShinyHunters (claimed)",
+    "sources": [
+      {
+        "label": "SC Media",
+        "url": "https://www.scworld.com/brief/infinite-campus-reports-hack-after-shinyhunters-extortion-attempt"
+      },
+      {
+        "label": "BleepingComputer (137,000 staff accounts)",
+        "url": "https://www.bleepingcomputer.com/news/security/infinite-campus-data-breach-affects-137-000-school-staff-accounts/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
+  },
+  {
     "id": "harris-education-solutions",
     "name": "Harris Education Solutions",
     "sector": "Shared platform",
