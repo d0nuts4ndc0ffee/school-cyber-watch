@@ -71,8 +71,8 @@
       "closure",
       "outage"
     ],
-    "summary": "The district lost internet and software access on 3 December, took some systems offline and closed all schools on 4 and 7 December, then moved to remote instruction for 8 and 9 December. It has brought in outside specialists and says it will notify people if it finds that personal information was accessed or taken. It has not confirmed a cyberattack or unauthorized access.",
-    "closure": "Schools closed 4 and 7 December; remote 8–9 December",
+    "summary": "The district lost internet and software access on 3 December, took some systems offline and closed all schools on 4 and 7 December, then taught remotely for the rest of that week. It has brought in outside specialists and says it will notify people if it finds that personal information was accessed or taken. It has not confirmed a cyberattack; the FBI has said it is aware of the problem.",
+    "closure": "Schools closed 4 and 7 December; remote 8–11 December",
     "sources": [
       {
         "label": "WPXI",
@@ -85,11 +85,15 @@
       {
         "label": "WPXI (remote instruction)",
         "url": "https://www.wpxi.com/news/local/highlands-school-district-operating-remote-instruction-tuesday-wednesday/6RL7BGCWORCEDPWC7JRWELHLVE/"
+      },
+      {
+        "label": "WPXI via Yahoo (FBI aware)",
+        "url": "https://www.yahoo.com/news/articles/fbi-says-aware-tech-issues-002620481.html"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-08",
-    "updatedAt": "2026-12-08"
+    "updatedAt": "2026-12-12"
   },
   {
     "id": "glendale-community-college",
@@ -2098,5 +2102,207 @@
     "status": "confirmed",
     "addedAt": "2026-11-12",
     "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "jennings-county-school-corporation",
+    "name": "Jennings County School Corporation",
+    "sector": "K-12",
+    "place": "North Vernon, Indiana",
+    "country": "United States",
+    "state": "Indiana",
+    "date": "2026-12-06",
+    "dateApprox": false,
+    "type": "other",
+    "impacts": [
+      "closure",
+      "outage"
+    ],
+    "summary": "An intrusion the superintendent described as a hack disrupted systems behind heating, lighting and classroom technology, and the district cancelled classes on 7 and 8 December. Schools then reopened while computer systems were still being restored. The district says authorities have told it they are not aware of any critical data being compromised; no attacker has been named.",
+    "closure": "Classes cancelled 7–8 December",
+    "sources": [
+      {
+        "label": "WLKY",
+        "url": "https://www.wlky.com/article/jennings-county-indiana-schools-hack-closure/74677424"
+      },
+      {
+        "label": "WHAS11 via Yahoo",
+        "url": "https://www.yahoo.com/news/articles/why-schools-jennings-county-were-172508647.html"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/jennings-county-school-corporation-indiana-cyberattack/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "id": "oxnard-union-high-school-district",
+    "name": "Oxnard Union High School District",
+    "sector": "K-12",
+    "place": "Oxnard, California",
+    "country": "United States",
+    "state": "California",
+    "date": "2026-12-04",
+    "dateApprox": false,
+    "type": "access",
+    "impacts": [
+      "outage",
+      "extortion"
+    ],
+    "summary": "The district took some systems offline after an incident that cut teachers off from email, classroom tools and internal systems, while schools stayed open. Some students received messages threatening to release data. The district says it is checking reports that personal data was accessed and downloaded from its student information system, which it has not verified.",
+    "sources": [
+      {
+        "label": "Ventura County Star via Yahoo",
+        "url": "https://www.yahoo.com/news/us/articles/oxnard-union-cyber-attack-takes-192310132.html"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/oxnard-union-school-district-cyber-incident/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "id": "upper-arlington-schools",
+    "name": "Upper Arlington City Schools",
+    "sector": "K-12",
+    "place": "Upper Arlington, Ohio",
+    "country": "United States",
+    "state": "Ohio",
+    "date": "2026-12-08",
+    "dateApprox": false,
+    "type": "other",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "A cyber incident knocked out phones, internet access and printing across the district of about 6,800 students from 8 December. Classes stayed open and temporary phone lines were set up. The district has brought in outside experts and has not said whether personal information was affected.",
+    "sources": [
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/upper-arlington-schools-ohio-cyber-incident-network-disruption/"
+      },
+      {
+        "label": "NewsForce247",
+        "url": "https://newsforce247.com/cyber-incident-keeps-upper-arlington-schools-phones-and-internet-offline-for-third-day/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "id": "examsoft",
+    "name": "ExamSoft (Turnitin)",
+    "sector": "Shared platform",
+    "place": "Nationwide (exam software used by law and other professional schools)",
+    "country": "United States",
+    "state": "Nationwide",
+    "date": "2026-12-09",
+    "dateApprox": false,
+    "type": "vendor",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "Turnitin took its ExamSoft exam portals offline on 9 December, blocking exam downloads and uploads during finals. It cites security maintenance after a Microsoft .NET vulnerability and says it is investigating unauthorized activity with outside experts. It has not said whether any data was accessed. This is separate from the earlier breach of Turnitin's academic integrity products.",
+    "sources": [
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/examsoft-cyber-incident-exam-outage/"
+      },
+      {
+        "label": "Wisevoter",
+        "url": "https://wisevoter.com/world/us/2026/12/10/examsoft-portals-offline-dotnet-vulnerability"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "id": "worthington-city-schools",
+    "name": "Worthington City Schools",
+    "sector": "K-12",
+    "place": "Worthington, Ohio",
+    "country": "United States",
+    "state": "Ohio",
+    "date": "2026-12-10",
+    "dateApprox": false,
+    "type": "other",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "The district detected suspicious activity on 10 December and has had disruption to phones, internet and online portals. It is investigating with an outside firm and has not said whether this was a cyberattack.",
+    "sources": [
+      {
+        "label": "Columbus Dispatch via Yahoo",
+        "url": "https://www.yahoo.com/news/us/articles/worthington-latest-school-district-facing-202617010.html"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "id": "icahn-school-of-medicine-at-mount-sinai",
+    "name": "Icahn School of Medicine at Mount Sinai",
+    "sector": "Higher ed",
+    "place": "New York, New York",
+    "country": "United States",
+    "state": "New York",
+    "date": "2026-11-30",
+    "dateApprox": false,
+    "type": "breach",
+    "impacts": [
+      "data",
+      "outage"
+    ],
+    "summary": "The medical school says it learned around 30 November that an unauthorized party may have copied files from a REDCap research data application, which it then took offline. The files may include names, Social Security numbers, demographic, diagnosis or treatment and insurance details, varying by person. The number affected has not been disclosed; its main electronic health record and patient portal were not affected.",
+    "sources": [
+      {
+        "label": "Icahn School of Medicine notice",
+        "url": "https://icahn.mssm.edu/about/data-privacy-notice"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/icahn-school-of-medicine-redcap-outage-new-york/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "id": "illinois-central-college",
+    "name": "Illinois Central College",
+    "sector": "Higher ed",
+    "place": "East Peoria, Illinois",
+    "country": "United States",
+    "state": "Illinois",
+    "date": "2026-06-01",
+    "dateApprox": true,
+    "type": "breach",
+    "impacts": [
+      "data",
+      "extortion"
+    ],
+    "summary": "A breach-tracking site reports that the college sent notices in late November about unauthorized access to data through its Oracle PeopleSoft system, found in June, involving current and former employees. ShinyHunters listed the college on its leak site in June, claiming payroll files with Social Security and bank details as well as student records; those claims are unverified. The number affected has not been reported.",
+    "actor": "ShinyHunters (claimed)",
+    "sources": [
+      {
+        "label": "UpGuard",
+        "url": "https://www.upguard.com/news/illinois-central-college-data-breach-2026-12-08"
+      },
+      {
+        "label": "Ransomware.live (ShinyHunters claim)",
+        "url": "https://ransomware.live/id/aWNjLmVkdUBzaGlueWh1bnRlcnM"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-12",
+    "updatedAt": "2026-12-12"
   }
 ]

@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-12",
+    "summary": "Added 7 incidents, including Jennings County schools in Indiana, closed 7–8 December after a hack, and outages or breaches at Oxnard Union (California), Upper Arlington and Worthington (Ohio), ExamSoft, Mount Sinai's medical school and Illinois Central College. Highlands (Pennsylvania) stayed remote through 11 December.",
+    "added": [
+      "jennings-county-school-corporation",
+      "oxnard-union-high-school-district",
+      "upper-arlington-schools",
+      "examsoft",
+      "worthington-city-schools",
+      "icahn-school-of-medicine-at-mount-sinai",
+      "illinois-central-college"
+    ],
+    "updated": [
+      "highlands-school-district"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "summary": "Added Infinite Campus, the K-12 student information system vendor whose Salesforce account was breached in March 2026; ShinyHunters leaked contact data for about 137,000 school staff accounts. No new developments found for other tracked incidents.",
     "added": [
