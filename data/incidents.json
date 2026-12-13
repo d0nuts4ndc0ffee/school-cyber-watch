@@ -175,9 +175,10 @@
     "dateApprox": false,
     "type": "other",
     "impacts": [
-      "outage"
+      "outage",
+      "extortion"
     ],
-    "summary": "The district reported an attempted cybersecurity intrusion and restricted network and technology access after spotting suspicious activity. Schools stayed open, but visitor access was limited because the electronic visitor management system was down. No successful intrusion or data theft has been confirmed.",
+    "summary": "The district reported an attempted cybersecurity intrusion and restricted network and technology access after spotting suspicious activity. Schools stayed open, but visitor access was limited because the electronic visitor management system was down. On 5 December the Interlock ransomware group listed the district on its leak site and claimed to have stolen about 690 GB of data. That claim is unverified, and the district has not confirmed any data theft.",
     "sources": [
       {
         "label": "FOX 26 Houston",
@@ -186,11 +187,16 @@
       {
         "label": "DysruptionHub",
         "url": "https://dysruptionhub.com/cleveland-isd-texas-cyber-intrusion/"
+      },
+      {
+        "label": "BreachNews (Interlock claim)",
+        "url": "https://breachnews.com/ransomware/cleveland-isd-interlock-ransomware-claim/"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-04",
-    "updatedAt": "2026-12-04"
+    "updatedAt": "2026-12-13",
+    "actor": "Interlock (claimed)"
   },
   {
     "id": "indiana-area-school-district",
@@ -1742,23 +1748,28 @@
     "place": "Upland, California",
     "country": "United States",
     "state": "California",
-    "date": "2026-07-24",
+    "date": "2026-07-02",
     "dateApprox": false,
     "type": "ransom",
     "impacts": [
+      "data",
       "extortion"
     ],
-    "summary": "The SafePay ransomware group claimed an attack on the district. The district has not publicly confirmed it.",
+    "summary": "The district has filed a breach notice with the California Attorney General giving 2 July 2026 as the date of the breach. The SafePay ransomware group had separately claimed an attack on the district; the filing page reviewed does not name an attacker, and the number of people affected and the types of data involved have not been established here.",
     "actor": "SafePay (claimed)",
     "sources": [
       {
         "label": "DeXpose",
         "url": "https://www.dexpose.io/safepay-ransomware-strikes-upland-unified-school-district/"
+      },
+      {
+        "label": "California Attorney General (district breach notice)",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-632351"
       }
     ],
-    "status": "unconfirmed",
+    "status": "confirmed",
     "addedAt": "2026-11-12",
-    "updatedAt": "2026-11-12"
+    "updatedAt": "2026-12-13"
   },
   {
     "id": "dc-public-schools",
@@ -2207,7 +2218,7 @@
     "impacts": [
       "outage"
     ],
-    "summary": "Turnitin took its ExamSoft exam portals offline on 9 December, blocking exam downloads and uploads during finals. It cites security maintenance after a Microsoft .NET vulnerability and says it is investigating unauthorized activity with outside experts. It has not said whether any data was accessed. This is separate from the earlier breach of Turnitin's academic integrity products.",
+    "summary": "Turnitin took its ExamSoft exam portals offline on 9 December, blocking exam downloads and uploads during finals. It cites security maintenance after a Microsoft .NET vulnerability and says it is investigating unauthorized activity with outside experts. Downloads and uploads returned on the Enterprise Portal early on 12 December, while the Legacy Portal was still offline. It has not said whether any data was accessed. This is separate from the earlier breach of Turnitin's academic integrity products.",
     "sources": [
       {
         "label": "DysruptionHub",
@@ -2220,7 +2231,7 @@
     ],
     "status": "confirmed",
     "addedAt": "2026-12-12",
-    "updatedAt": "2026-12-12"
+    "updatedAt": "2026-12-13"
   },
   {
     "id": "worthington-city-schools",
@@ -2235,16 +2246,24 @@
     "impacts": [
       "outage"
     ],
-    "summary": "The district detected suspicious activity on 10 December and has had disruption to phones, internet and online portals. It is investigating with an outside firm and has not said whether this was a cyberattack.",
+    "summary": "The district detected suspicious network activity on 10 December, lost internet access and had limited staff email, with possible trouble for online portals. An outside firm is helping investigate, and a spokesperson could not say whether it was a cyberattack. The district has not said whether personal data was affected; at least one school told families classes would go ahead as scheduled.",
     "sources": [
       {
         "label": "Columbus Dispatch via Yahoo",
         "url": "https://www.yahoo.com/news/us/articles/worthington-latest-school-district-facing-202617010.html"
+      },
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/worthington-city-schools-ohio-network-disruption/"
+      },
+      {
+        "label": "NewsForce247",
+        "url": "https://newsforce247.com/worthington-schools-grapple-with-network-disruption-after-suspicious-activity-found/"
       }
     ],
-    "status": "unconfirmed",
+    "status": "confirmed",
     "addedAt": "2026-12-12",
-    "updatedAt": "2026-12-12"
+    "updatedAt": "2026-12-13"
   },
   {
     "id": "icahn-school-of-medicine-at-mount-sinai",
@@ -2304,5 +2323,157 @@
     "status": "unconfirmed",
     "addedAt": "2026-12-12",
     "updatedAt": "2026-12-12"
+  },
+  {
+    "id": "moody-bible-institute",
+    "name": "Moody Bible Institute",
+    "sector": "Higher ed",
+    "place": "Chicago, Illinois",
+    "country": "United States",
+    "state": "Illinois",
+    "date": "2026-06-12",
+    "dateApprox": false,
+    "type": "breach",
+    "impacts": [
+      "data",
+      "extortion"
+    ],
+    "summary": "The institute filed a breach notice with the California Attorney General for an incident on 12 June 2026. The ShinyHunters extortion group had listed it on its leak site, and Have I Been Pwned later found about 2.3 million email addresses in published data, which is not a count of people. Moody reported to Oregon that 155,226 people were affected, according to BreachNews.",
+    "people": 155226,
+    "peopleNote": "people affected, per an Oregon filing as reported by BreachNews",
+    "actor": "ShinyHunters (claimed)",
+    "sources": [
+      {
+        "label": "California Attorney General",
+        "url": "https://oag.ca.gov/ecrime/databreach/reports/sb24-626988"
+      },
+      {
+        "label": "BreachNews",
+        "url": "https://breachnews.com/breaches/shinyhunters-lists-4-u-s-colleges-in-latest-education-sector-extortion-campaign/"
+      },
+      {
+        "label": "Have I Been Pwned",
+        "url": "https://haveibeenpwned.com/Breach/MoodyBibleInstitute"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "id": "houston-city-college",
+    "name": "Houston City College",
+    "sector": "Higher ed",
+    "place": "Houston, Texas",
+    "country": "United States",
+    "state": "Texas",
+    "date": "2026-06-01",
+    "dateApprox": true,
+    "type": "breach",
+    "impacts": [
+      "data",
+      "extortion"
+    ],
+    "summary": "ShinyHunters listed the college (formerly Houston Community College) on its leak site in June 2026 and later published data it said it took. Have I Been Pwned found about 831,600 unique email addresses, along with names, dates of birth, addresses, phone numbers, citizenship status and academic records. No public confirmation from the college was found.",
+    "people": 831600,
+    "peopleNote": "unique email addresses in the published data (Have I Been Pwned count)",
+    "actor": "ShinyHunters (claimed)",
+    "sources": [
+      {
+        "label": "Have I Been Pwned",
+        "url": "https://haveibeenpwned.com/Breach/HoustonCityCollege"
+      },
+      {
+        "label": "BreachNews",
+        "url": "https://breachnews.com/breaches/shinyhunters-lists-4-u-s-colleges-in-latest-education-sector-extortion-campaign/"
+      },
+      {
+        "label": "Cyber Press",
+        "url": "https://cyberpress.org/houston-city-college-breach/"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "id": "mississippi-office-of-student-financial-aid",
+    "name": "Mississippi Office of Student Financial Aid",
+    "sector": "Shared platform",
+    "place": "Jackson, Mississippi (state college financial aid agency)",
+    "country": "United States",
+    "state": "Mississippi",
+    "date": "2026-09-07",
+    "dateApprox": false,
+    "type": "other",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "A cyberattack on the offices of Mississippi Institutions of Higher Learning left the state's student financial aid office unable to process applications or payments, though it could still receive applications. The agency was working with federal law enforcement to find out whether confidential data was accessed, and no effect on individual colleges had been reported. Officials later said no ransom was paid.",
+    "sources": [
+      {
+        "label": "Mississippi Today",
+        "url": "https://mississippitoday.org/2026/09/10/cyberattack-financial-aid-ihl/"
+      },
+      {
+        "label": "WLOX",
+        "url": "https://www.wlox.com/2026/09/10/ms-ihl-experiences-network-security-incident/"
+      },
+      {
+        "label": "Mississippi Today (no ransom paid)",
+        "url": "https://mississippitoday.org/2026/09/22/no-ransoms-cyberattacks-ummc-ihl/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "id": "georgetown-university",
+    "name": "Georgetown University",
+    "sector": "Higher ed",
+    "place": "Washington, D.C.",
+    "country": "United States",
+    "state": "District of Columbia",
+    "date": "2026-12-02",
+    "dateApprox": false,
+    "type": "access",
+    "impacts": [],
+    "summary": "Georgetown told its community on 2 December that a series of sophisticated, AI-driven phishing attacks earlier in the fall semester had led to compromised accounts. It said it has tightened login and email filtering measures, and it gave no count of affected accounts. The date shown is the date of the disclosure.",
+    "sources": [
+      {
+        "label": "The Hoya",
+        "url": "https://thehoya.com/news/gu-faced-aggressive-ai-driven-cyberattack-this-fall-officials-say/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "id": "southern-california-university-of-health-sciences",
+    "name": "Southern California University of Health Sciences",
+    "sector": "Higher ed",
+    "place": "Whittier, California",
+    "country": "United States",
+    "state": "California",
+    "date": "2026-03-23",
+    "dateApprox": false,
+    "type": "breach",
+    "impacts": [
+      "data"
+    ],
+    "summary": "An unauthorized party viewed and copied university files on 23 and 24 March 2026, and notice letters went out around May. The data involved includes names and Social Security numbers. These details come from a secondary litigation-tracking site that cites state attorney general filings not checked here.",
+    "people": 2206,
+    "peopleNote": "people affected, per a breach tracker",
+    "sources": [
+      {
+        "label": "Settlement Insight",
+        "url": "https://settlementinsight.com/southern-university-health-sciences-data-breach-lawsuit"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-13",
+    "updatedAt": "2026-12-13"
   }
 ]

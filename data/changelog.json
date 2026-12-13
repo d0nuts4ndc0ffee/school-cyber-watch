@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-13",
+    "summary": "Added 5 incidents, including June data thefts at Moody Bible Institute (155,226 people) and Houston City College (unconfirmed; about 831,600 email addresses), and a September cyberattack on Mississippi's student financial aid office. Upland Unified and Worthington are now confirmed, and Interlock claims the Cleveland ISD (Texas) intrusion.",
+    "added": [
+      "moody-bible-institute",
+      "houston-city-college",
+      "mississippi-office-of-student-financial-aid",
+      "georgetown-university",
+      "southern-california-university-of-health-sciences"
+    ],
+    "updated": [
+      "upland-unified-school-district",
+      "cleveland-independent-school-district",
+      "worthington-city-schools",
+      "examsoft"
+    ]
+  },
+  {
     "date": "2026-12-12",
     "summary": "Added 7 incidents, including Jennings County schools in Indiana, closed 7–8 December after a hack, and outages or breaches at Oxnard Union (California), Upper Arlington and Worthington (Ohio), ExamSoft, Mount Sinai's medical school and Illinois Central College. Highlands (Pennsylvania) stayed remote through 11 December.",
     "added": [
