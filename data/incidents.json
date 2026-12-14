@@ -1,5 +1,194 @@
 [
   {
+    "id": "california-department-of-education",
+    "name": "California Department of Education (ETS testing contractor)",
+    "sector": "Shared platform",
+    "place": "Statewide (California public school students)",
+    "country": "United States",
+    "state": "California",
+    "date": "2026-05-22",
+    "dateApprox": false,
+    "type": "vendor",
+    "impacts": [
+      "data"
+    ],
+    "summary": "The state says student files were accessed and copied from a secure file transfer site run by its testing contractor, ETS, using a compromised login between 22 May and 18 September. Data included names, dates of birth, addresses, state student IDs, demographic, disability and program information and test results, but not Social Security numbers, financial details or passwords. News reports say millions of current and former students may be affected; no exact count has been released. Notices began on 16 October, and officials said they had found no evidence the data was published.",
+    "sources": [
+      {
+        "label": "California Department of Education",
+        "url": "https://www.cde.ca.gov/nr/ne/yr26/yr26rel45.asp"
+      },
+      {
+        "label": "The Record",
+        "url": "https://therecord.media/california-warns-all-public-school-students-of-data-breach"
+      },
+      {
+        "label": "EdWeek / Los Angeles Times",
+        "url": "https://www.edweek.org/technology/hackers-steal-personal-data-of-millions-of-california-students-in-massive-breach/2026/10"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "seminole-county-school-system",
+    "name": "Seminole County School System",
+    "sector": "K-12",
+    "place": "Donalsonville, Georgia",
+    "country": "United States",
+    "state": "Georgia",
+    "date": "2026-10-19",
+    "dateApprox": false,
+    "type": "other",
+    "impacts": [
+      "outage",
+      "extortion"
+    ],
+    "summary": "The district took technology systems offline after spotting unusual activity on 19 October and brought in outside specialists. It said it did not yet know whether any information was affected. A group calling itself Global Secret Group later listed the district and claims to have released stolen files; the district has not named an attacker or confirmed any data theft.",
+    "actor": "Global Secret Group (claimed)",
+    "sources": [
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/seminole-georgia-schools-cyber-incident/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "hampden-sydney-college",
+    "name": "Hampden-Sydney College",
+    "sector": "Higher ed",
+    "place": "Hampden-Sydney, Virginia",
+    "country": "United States",
+    "state": "Virginia",
+    "date": "2026-12-13",
+    "dateApprox": false,
+    "type": "ransom",
+    "impacts": [
+      "extortion"
+    ],
+    "summary": "The Qilin ransomware group listed the college on its leak site on 13 December. The college has not publicly confirmed an attack, and no data amount has been reported. The date is when the claim appeared.",
+    "actor": "Qilin (claimed)",
+    "sources": [
+      {
+        "label": "Ransomware.live (Qilin claim)",
+        "url": "https://www.ransomware.live/id/SGFtcGRlbi1TeWRuZXkgQ29sbGVnZUBxaWxpbg"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "bard-college",
+    "name": "Bard College",
+    "sector": "Higher ed",
+    "place": "Annandale-on-Hudson, New York",
+    "country": "United States",
+    "state": "New York",
+    "date": "2026-12-10",
+    "dateApprox": false,
+    "type": "ransom",
+    "impacts": [
+      "extortion"
+    ],
+    "summary": "The LockBit ransomware group listed the college, including a Bard Early College web address, on its leak site on 10 December and threatened to release data. The college has not publicly confirmed an attack and the claim is unverified.",
+    "actor": "LockBit (claimed)",
+    "sources": [
+      {
+        "label": "DeXpose (LockBit claim)",
+        "url": "https://www.dexpose.io/lockbit-5-0-strikes-bard-early-college/"
+      },
+      {
+        "label": "Breachsense listing",
+        "url": "https://www.breachsense.com/breaches/2026/december/"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "university-of-california-san-diego",
+    "name": "University of California San Diego",
+    "sector": "Higher ed",
+    "place": "La Jolla, California",
+    "country": "United States",
+    "state": "California",
+    "date": "2026-12-09",
+    "dateApprox": false,
+    "type": "ransom",
+    "impacts": [
+      "extortion"
+    ],
+    "summary": "The LockBit ransomware group listed a UC San Diego online forms address on its leak site on 9 December. The university has not publicly confirmed an attack, and no data amount has been reported. The claim is unverified.",
+    "actor": "LockBit (claimed)",
+    "sources": [
+      {
+        "label": "Ransomware.live (LockBit claim)",
+        "url": "https://www.ransomware.live/id/ZWZvcm1zLnVjc2QuZWR1QGxvY2tiaXQ1"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "republic-county-usd-109",
+    "name": "Republic County Unified School District 109",
+    "sector": "K-12",
+    "place": "Belleville, Kansas",
+    "country": "United States",
+    "state": "Kansas",
+    "date": "2026-12-09",
+    "dateApprox": false,
+    "type": "ransom",
+    "impacts": [
+      "data",
+      "extortion"
+    ],
+    "summary": "A group calling itself Booba Project listed the district on its leak site on 9 December and claims to hold stolen data. The district has not publicly confirmed an attack and the claim is unverified.",
+    "actor": "Booba Project (claimed)",
+    "sources": [
+      {
+        "label": "Ransomware.live (Booba Project claim)",
+        "url": "https://www.ransomware.live/id/UmVwdWJsaWMgQ291bnR5IFVuaWZpZWQgU2Nob29sIERpc3RyaWN0IDEwOUBCb29iYSBQcm9qZWN0"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "palo-alto-university",
+    "name": "Palo Alto University",
+    "sector": "Higher ed",
+    "place": "Palo Alto, California",
+    "country": "United States",
+    "state": "California",
+    "date": "2026-12-07",
+    "dateApprox": false,
+    "type": "ransom",
+    "impacts": [
+      "data",
+      "extortion"
+    ],
+    "summary": "The INC ransomware group listed the university and claims to have gained access to its internal network and sensitive data. The university has not publicly confirmed an attack and the claim is unverified. The date is when the claim was reported.",
+    "actor": "INC Ransom (claimed)",
+    "sources": [
+      {
+        "label": "DeXpose (INC Ransom claim)",
+        "url": "https://www.dexpose.io/incransom-targets-palo-alto-university/"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-14",
+    "updatedAt": "2026-12-14"
+  },
+  {
     "id": "infinite-campus",
     "name": "Infinite Campus",
     "sector": "Shared platform",
@@ -2308,9 +2497,13 @@
       "data",
       "extortion"
     ],
-    "summary": "A breach-tracking site reports that the college sent notices in late November about unauthorized access to data through its Oracle PeopleSoft system, found in June, involving current and former employees. ShinyHunters listed the college on its leak site in June, claiming payroll files with Social Security and bank details as well as student records; those claims are unverified. The number affected has not been reported.",
+    "summary": "The college has confirmed that data on its third-party Oracle PeopleSoft system may have been accessed without authorization through a software vulnerability, which it learned of on 24 June. It says current and former employees were affected and no student records were; letters went out on 25 November. ShinyHunters listed the college on its leak site, claiming payroll files with Social Security and bank details as well as student records; those claims are unverified. The number affected has not been reported.",
     "actor": "ShinyHunters (claimed)",
     "sources": [
+      {
+        "label": "25News Now",
+        "url": "https://www.25newsnow.com/2026/12/08/illinois-central-college-employees-impacted-by-data-breach/"
+      },
       {
         "label": "UpGuard",
         "url": "https://www.upguard.com/news/illinois-central-college-data-breach-2026-12-08"
@@ -2320,9 +2513,9 @@
         "url": "https://ransomware.live/id/aWNjLmVkdUBzaGlueWh1bnRlcnM"
       }
     ],
-    "status": "unconfirmed",
+    "status": "confirmed",
     "addedAt": "2026-12-12",
-    "updatedAt": "2026-12-12"
+    "updatedAt": "2026-12-14"
   },
   {
     "id": "moody-bible-institute",

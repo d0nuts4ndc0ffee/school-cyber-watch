@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-14",
+    "summary": "Added 7 incidents, including a California testing-contractor breach, disclosed in October, that may affect millions of students, an October outage in Seminole County, Georgia, and five unconfirmed leak-site claims. Illinois Central College has now confirmed its employee data breach.",
+    "added": [
+      "california-department-of-education",
+      "seminole-county-school-system",
+      "hampden-sydney-college",
+      "bard-college",
+      "university-of-california-san-diego",
+      "republic-county-usd-109",
+      "palo-alto-university"
+    ],
+    "updated": [
+      "illinois-central-college"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "summary": "Added 5 incidents, including June data thefts at Moody Bible Institute (155,226 people) and Houston City College (unconfirmed; about 831,600 email addresses), and a September cyberattack on Mississippi's student financial aid office. Upland Unified and Worthington are now confirmed, and Interlock claims the Cleveland ISD (Texas) intrusion.",
     "added": [
