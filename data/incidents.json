@@ -1,5 +1,35 @@
 [
   {
+    "id": "henrico-county-public-schools",
+    "name": "Henrico County Public Schools (Hazel Health vendor breach)",
+    "sector": "K-12",
+    "place": "Henrico County, Virginia",
+    "country": "United States",
+    "state": "Virginia",
+    "date": "2026-09-04",
+    "dateApprox": false,
+    "type": "vendor",
+    "impacts": [
+      "data"
+    ],
+    "summary": "Henrico County Public Schools told families on 11 December that Hazel Health, its partner for virtual physical and mental health care, had a breach between 4 and 9 September. About 42,500 current and former students are affected, including some who never used the service because the division shares basic directory data with the vendor. Exposed data was names, dates of birth and student ID numbers; the vendor says it holds no Social Security or payment information, and it has not addressed whether health records were involved. No attacker has been named and services are continuing.",
+    "people": 42500,
+    "peopleNote": "current and former students",
+    "sources": [
+      {
+        "label": "WTVR CBS 6",
+        "url": "https://www.wtvr.com/news/local-news/henrico-county/school-data-breach-dec-11-2026"
+      },
+      {
+        "label": "12 On Your Side (WWBT)",
+        "url": "https://www.12onyourside.com/2026/12/14/more-than-4200-current-former-henrico-students-impacted-by-data-breach/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-18",
+    "updatedAt": "2026-12-18"
+  },
+  {
     "id": "california-department-of-education",
     "name": "California Department of Education (ETS testing contractor)",
     "sector": "Shared platform",
