@@ -1,5 +1,53 @@
 [
   {
+    "id": "duke-university",
+    "name": "Duke University",
+    "sector": "Higher ed",
+    "place": "Durham, North Carolina",
+    "country": "United States",
+    "state": "North Carolina",
+    "date": "2026-12-19",
+    "dateApprox": true,
+    "type": "other",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "Duke restricted access to some systems, including those of its Fuqua School of Business and its online store, over the weekend of 19-20 December after a cyberattack. The university confirmed the disruption in a statement; no attacker, data theft or number of people affected has been reported. The date is approximate, inferred from the weekend reference.",
+    "sources": [
+      {
+        "label": "NBC News (via NBC New York)",
+        "url": "https://www.nbcnewyork.com/news/tech/cyberattacks-disrupt-duke-university-carnegie-mellon/6587170/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-23",
+    "updatedAt": "2026-12-23"
+  },
+  {
+    "id": "carnegie-mellon-university",
+    "name": "Carnegie Mellon University",
+    "sector": "Higher ed",
+    "place": "Pittsburgh, Pennsylvania",
+    "country": "United States",
+    "state": "Pennsylvania",
+    "date": "2026-12-18",
+    "dateApprox": true,
+    "type": "other",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "Carnegie Mellon said it responded to a cyberattack on its computing systems around Friday 18 December and restricted remote access, which it later began restoring. The university describes the attack as AI-assisted and says its review so far found no evidence that institutional or personal data was taken. No attacker has been named. The date is approximate, inferred from the Friday reference.",
+    "sources": [
+      {
+        "label": "NBC News (via NBC New York)",
+        "url": "https://www.nbcnewyork.com/news/tech/cyberattacks-disrupt-duke-university-carnegie-mellon/6587170/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-23",
+    "updatedAt": "2026-12-23"
+  },
+  {
     "id": "henrico-county-public-schools",
     "name": "Henrico County Public Schools (Hazel Health vendor breach)",
     "sector": "K-12",

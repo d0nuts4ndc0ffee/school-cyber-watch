@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-23",
+    "summary": "Added 2 incidents: confirmed cyberattacks at Duke University and Carnegie Mellon University (both disrupted systems and restricted access the weekend of 19-20 December; Carnegie Mellon found no evidence of data theft so far). No new developments on unconfirmed records.",
+    "added": [
+      "duke-university",
+      "carnegie-mellon-university"
+    ],
+    "updated": []
+  },
+  {
     "date": "2026-12-18",
     "summary": "Added 1 incident: a Hazel Health vendor breach affecting about 42,500 current and former Henrico County (Virginia) students, disclosed to families on 11 December. No other new US incidents or developments found.",
     "added": [

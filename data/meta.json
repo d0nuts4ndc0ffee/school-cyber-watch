@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-22T10:52:43Z",
+  "lastRunAt": "2026-12-23T10:52:56Z",
   "lastRunStatus": "ok",
-  "lastRunSummary": "14 US searches. No new incidents and no new developments on unconfirmed records (Hampden-Sydney, Bard, UCSD, Houston City College, Harris Education Solutions remain unconfirmed). SUNY's 14 December statement on recent vendor-related breaches names no campus or incident, and the University of Phoenix breach dates from late 2025, so neither was added.",
+  "lastRunSummary": "15 US searches. Added Duke University and Carnegie Mellon University (confirmed by both schools; system restrictions the weekend of 19-20 Dec). No new developments on unconfirmed records (Hampden-Sydney, Bard, UCSD, Houston City College, Harris Education Solutions remain unconfirmed); other results were older incidents.",
   "coverageStart": "2026-01-01"
 }
