@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-23T10:52:56Z",
+  "lastRunAt": "2026-12-24T10:53:18Z",
   "lastRunStatus": "ok",
-  "lastRunSummary": "15 US searches. Added Duke University and Carnegie Mellon University (confirmed by both schools; system restrictions the weekend of 19-20 Dec). No new developments on unconfirmed records (Hampden-Sydney, Bard, UCSD, Houston City College, Harris Education Solutions remain unconfirmed); other results were older incidents.",
+  "lastRunSummary": "17 US searches. Added Cromwell Public Schools (CT, confirmed by superintendent letter). Updated Duke and Carnegie Mellon. No new developments on unconfirmed records (Houston City College source is a July article, unchanged); Omaha/Douglas County ransomware is a city/county incident with no school impact reported, so not added.",
   "coverageStart": "2026-01-01"
 }

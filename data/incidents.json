@@ -1,5 +1,30 @@
 [
   {
+    "id": "cromwell-public-schools",
+    "name": "Cromwell Public Schools",
+    "sector": "K-12",
+    "place": "Cromwell, Connecticut",
+    "country": "United States",
+    "state": "Connecticut",
+    "date": "2026-12-21",
+    "dateApprox": true,
+    "type": "other",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "The superintendent told families in a letter on 21 December that a cybersecurity incident had affected the district and that some systems were taken offline, which may limit communication with school offices. The district hired legal counsel and a forensics firm, reported the matter to police, and said classes and emergency systems were unaffected. The date is approximate, as the district said only that the incident was recent; no attacker or number of people affected has been reported.",
+    "closure": "None reported",
+    "sources": [
+      {
+        "label": "Hartford Courant (via Yahoo News)",
+        "url": "https://www.yahoo.com/news/articles/ct-school-district-affected-cybersecurity-170200567.html"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-24",
+    "updatedAt": "2026-12-24"
+  },
+  {
     "id": "duke-university",
     "name": "Duke University",
     "sector": "Higher ed",
@@ -12,16 +37,20 @@
     "impacts": [
       "outage"
     ],
-    "summary": "Duke restricted access to some systems, including those of its Fuqua School of Business and its online store, over the weekend of 19-20 December after a cyberattack. The university confirmed the disruption in a statement; no attacker, data theft or number of people affected has been reported. The date is approximate, inferred from the weekend reference.",
+    "summary": "Duke restricted access to some systems, including those of its Fuqua School of Business and its online store, over the weekend of 19-20 December after a cyberattack. The Duke Stores site was back online by Monday night, but the Fuqua site was still inaccessible and Duke brought forward a device-verification program to block unverified devices from its network. Neither Duke nor the press has reported an attacker, data theft or a number of people affected. The date is approximate, inferred from the weekend reference.",
     "sources": [
       {
         "label": "NBC News (via NBC New York)",
         "url": "https://www.nbcnewyork.com/news/tech/cyberattacks-disrupt-duke-university-carnegie-mellon/6587170/"
+      },
+      {
+        "label": "WRAL",
+        "url": "https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-23",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "carnegie-mellon-university",
@@ -36,16 +65,20 @@
     "impacts": [
       "outage"
     ],
-    "summary": "Carnegie Mellon said it responded to a cyberattack on its computing systems around Friday 18 December and restricted remote access, which it later began restoring. The university describes the attack as AI-assisted and says its review so far found no evidence that institutional or personal data was taken. No attacker has been named. The date is approximate, inferred from the Friday reference.",
+    "summary": "Carnegie Mellon's CIO said the university found an AI-assisted attack on its computing systems on the morning of Friday 18 December. Several systems were taken offline and remote access was restricted, and the school is restoring access in phases with new safeguards. It reports no evidence that institutional or personal data was taken, and no attacker has been named. The date is approximate.",
     "sources": [
       {
         "label": "NBC News (via NBC New York)",
         "url": "https://www.nbcnewyork.com/news/tech/cyberattacks-disrupt-duke-university-carnegie-mellon/6587170/"
+      },
+      {
+        "label": "CBS News Pittsburgh",
+        "url": "https://cbsnews.com/pittsburgh/news/carnegie-mellon-ai-assisted-cyberattack"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-23",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-24"
   },
   {
     "id": "henrico-county-public-schools",
