@@ -1,5 +1,29 @@
 [
   {
+    "id": "myschoolworx",
+    "name": "MySchoolWorx (student information system vendor)",
+    "sector": "Shared platform",
+    "place": "Doral, Florida",
+    "country": "United States",
+    "state": "Florida",
+    "date": "2026-11-23",
+    "dateApprox": false,
+    "type": "vendor",
+    "impacts": [
+      "data"
+    ],
+    "summary": "MySchoolWorx, a Florida company that supplies cloud student information software to private K-12 schools, said on 23 December that it learned on 23 November that data had been taken from its new-student enrollment portal. It shut the affected system the next day and reported the matter to the FBI. The stolen enrollment forms include names, addresses, dates of birth, Social Security numbers and limited medical alert details. The company has not named the schools or said how many people are affected, and says it found no sign other systems were touched.",
+    "sources": [
+      {
+        "label": "MySchoolWorx notice (via National Law Review)",
+        "url": "https://natlawreview.com/press-releases/myschoolworx-announces-cybersecurity-incident"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-25",
+    "updatedAt": "2026-12-25"
+  },
+  {
     "id": "cromwell-public-schools",
     "name": "Cromwell Public Schools",
     "sector": "K-12",
@@ -37,7 +61,7 @@
     "impacts": [
       "outage"
     ],
-    "summary": "Duke restricted access to some systems, including those of its Fuqua School of Business and its online store, over the weekend of 19-20 December after a cyberattack. The Duke Stores site was back online by Monday night, but the Fuqua site was still inaccessible and Duke brought forward a device-verification program to block unverified devices from its network. Neither Duke nor the press has reported an attacker, data theft or a number of people affected. The date is approximate, inferred from the weekend reference.",
+    "summary": "Duke restricted access to some systems, including those of its Fuqua School of Business and its online store, over the weekend of 19-20 December after a cyberattack. The Duke Stores site was back by Monday night, but Fuqua was still inaccessible. Duke's security chief said a string of incidents that week, also touching Trinity College of Arts & Sciences and a GitLab server, led Duke to bring forward a device-verification program, blocking thousands of unverified devices, with some services expected to stay down until after the holidays. Duke has not reported an attacker, data theft or a number of people affected. The date is approximate.",
     "sources": [
       {
         "label": "NBC News (via NBC New York)",
@@ -46,11 +70,15 @@
       {
         "label": "WRAL",
         "url": "https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/"
+      },
+      {
+        "label": "Becker's Hospital Review",
+        "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/duke-blocks-thousands-of-devices-as-ai-powered-attacks-surge/"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-23",
-    "updatedAt": "2026-12-24"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "carnegie-mellon-university",
@@ -65,7 +93,7 @@
     "impacts": [
       "outage"
     ],
-    "summary": "Carnegie Mellon's CIO said the university found an AI-assisted attack on its computing systems on the morning of Friday 18 December. Several systems were taken offline and remote access was restricted, and the school is restoring access in phases with new safeguards. It reports no evidence that institutional or personal data was taken, and no attacker has been named. The date is approximate.",
+    "summary": "Carnegie Mellon's CIO said the university detected an AI-assisted attack on its computing systems around noon on Friday 18 December, after moving to a heightened protective posture that morning. Remote access to some services and websites was restricted; cloud services such as Gmail, Canvas and Workday were not affected. In a 21 December campus message, the CIO said containment was confirmed over the weekend, new VPNs were added and access is being restored in phases, with no evidence that personal or institutional data was taken. Next steps will be shared after winter break and no attacker has been named. The date is approximate.",
     "sources": [
       {
         "label": "NBC News (via NBC New York)",
@@ -74,11 +102,15 @@
       {
         "label": "CBS News Pittsburgh",
         "url": "https://cbsnews.com/pittsburgh/news/carnegie-mellon-ai-assisted-cyberattack"
+      },
+      {
+        "label": "Carnegie Mellon CIO campus update (21 Dec)",
+        "url": "https://www.cmu.edu/computing/verify/12.21.26_campus_update.pdf"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-23",
-    "updatedAt": "2026-12-24"
+    "updatedAt": "2026-12-25"
   },
   {
     "id": "henrico-county-public-schools",

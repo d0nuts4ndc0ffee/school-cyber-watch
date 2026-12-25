@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-24T10:53:18Z",
+  "lastRunAt": "2026-12-25T10:53:02Z",
   "lastRunStatus": "ok",
-  "lastRunSummary": "17 US searches. Added Cromwell Public Schools (CT, confirmed by superintendent letter). Updated Duke and Carnegie Mellon. No new developments on unconfirmed records (Houston City College source is a July article, unchanged); Omaha/Douglas County ransomware is a city/county incident with no school impact reported, so not added.",
+  "lastRunSummary": "15 US searches. Added MySchoolWorx (FL vendor breach of private-school enrollment data, confirmed by company notice). Updated Duke and Carnegie Mellon. No new developments found on unconfirmed records; no new school closures.",
   "coverageStart": "2026-01-01"
 }

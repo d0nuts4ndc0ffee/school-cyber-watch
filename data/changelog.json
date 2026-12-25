@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-25",
+    "summary": "Added 1 incident: a confirmed vendor breach at MySchoolWorx, a student-information-system supplier to private K-12 schools, where enrollment forms with Social Security numbers were taken (schools and number of people not yet disclosed). Updated Duke (more units hit, device blocking, some services down past the holidays) and Carnegie Mellon (containment confirmed, no evidence of data theft). No new developments on unconfirmed records.",
+    "added": [
+      "myschoolworx"
+    ],
+    "updated": [
+      "duke-university",
+      "carnegie-mellon-university"
+    ]
+  },
+  {
     "date": "2026-12-24",
     "summary": "Added 1 incident: a confirmed cybersecurity incident at Cromwell Public Schools in Connecticut (systems offline, classes continue). Updated Duke (stores site restored, Fuqua still down) and Carnegie Mellon (discovered 18 Dec, no evidence of data theft). No new developments on unconfirmed records.",
     "added": [
