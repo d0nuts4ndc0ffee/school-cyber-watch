@@ -12,7 +12,7 @@
     "impacts": [
       "outage"
     ],
-    "summary": "The town of Plainville said suspicious activity was found on the network it shares with the community schools, and it was contained by taking systems offline. As of 22 December the town's computers were still down while outside cybersecurity experts assessed them. The town said it saw no sign of a consequential data breach or compromised sensitive information. The date is approximate, as the town said only that the incident happened the week before; no attacker has been named and the effect on classes was not reported.",
+    "summary": "The town of Plainville said a cybersecurity issue affected the computer network for the town and its community schools, and that it took steps to contain suspicious activity. As of 22 December the town's networks were still offline while outside cybersecurity experts helped assess them. The town said it saw no sign of a consequential data breach or compromised sensitive information. The date is approximate, as the town said only that the incident happened the week before; no attacker has been named and the effect on classes was not reported.",
     "closure": "Not reported",
     "sources": [
       {
@@ -2824,17 +2824,25 @@
     "impacts": [
       "data"
     ],
-    "summary": "An unauthorized party viewed and copied university files on 23 and 24 March 2026, and notice letters went out around May. The data involved includes names and Social Security numbers. These details come from a secondary litigation-tracking site that cites state attorney general filings not checked here.",
+    "summary": "The university says an unauthorized party viewed and copied files on 23 and 24 March 2026, and that it noticed the activity on 24 March. Its filing with the Maine attorney general counts 2,206 people affected, with letters sent on 18 May and free credit monitoring offered. The public copy of the letter does not list which details were taken; breach trackers say names and Social Security numbers were involved.",
     "people": 2206,
-    "peopleNote": "people affected, per a breach tracker",
+    "peopleNote": "people affected, per the university's filing with the Maine attorney general",
     "sources": [
+      {
+        "label": "University notice (California Attorney General)",
+        "url": "https://oag.ca.gov/system/files/Southern%20California%20University%20of%20Health%20Sciences%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf"
+      },
+      {
+        "label": "Maine Attorney General filing",
+        "url": "https://www.maine.gov/agviewer/content/ag/985235c7-cb95-4be2-8792-a1252b4f8318/6eea4b75-adc7-4213-a659-4057e79f4c2d.html"
+      },
       {
         "label": "Settlement Insight",
         "url": "https://settlementinsight.com/southern-university-health-sciences-data-breach-lawsuit"
       }
     ],
-    "status": "unconfirmed",
+    "status": "confirmed",
     "addedAt": "2026-12-13",
-    "updatedAt": "2026-12-13"
+    "updatedAt": "2026-12-26"
   }
 ]

@@ -1,11 +1,13 @@
 [
   {
     "date": "2026-12-26",
-    "summary": "Added 1 incident: a confirmed cybersecurity incident on the shared town and school network in Plainville, Connecticut (systems offline since mid-December, town reports no sign of a consequential data breach). No new developments on unconfirmed records.",
+    "summary": "Added 1 incident: a confirmed cybersecurity incident on the network serving the town and schools in Plainville, Connecticut (town networks still offline on 22 December, no sign of a consequential data breach reported). Southern California University of Health Sciences moved to confirmed after its official breach filings were found; they count 2,206 people. All 14 unconfirmed records were rechecked, and the other 13 still have no official confirmation. This entry replaces an earlier version that said there was nothing new before every record had been checked.",
     "added": [
       "plainville-community-schools"
     ],
-    "updated": []
+    "updated": [
+      "southern-california-university-of-health-sciences"
+    ]
   },
   {
     "date": "2026-12-25",

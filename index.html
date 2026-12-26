@@ -365,6 +365,7 @@ const FTC_CHILD = ['FTC: protect your child from identity theft','https://consum
 const FTC_FREEZE = ['FTC: credit freezes and fraud alerts','https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts'];
 const IDTHEFT = ['IdentityTheft.gov','https://www.identitytheft.gov/'];
 const CISA = ['CISA #StopRansomware Guide','https://www.cisa.gov/stopransomware/ransomware-guide'];
+const CISA_NOW = ['CISA ransomware response checklist','https://www.cisa.gov/stopransomware/ive-been-hit-ransomware'];
 const freezeChild = ["Freeze your child's credit", "It's free. For a child under 16, ask Equifax, Experian and TransUnion for a freeze on their behalf. At 16 or 17, they can request it themselves. This matters most if a Social Security number was exposed.", FTC_CHILD];
 const freezeSelf = ['Freeze your credit', "It's free at Equifax, Experian and TransUnion, and you don't have to wait for signs of misuse. This matters most if your Social Security number was exposed.", FTC_FREEZE];
 const freezeBoth = ['Freeze credit for anyone affected', "It's free at Equifax, Experian and TransUnion. You can ask on behalf of a child under 16. This matters most if a Social Security number was exposed.", FTC_CHILD];
@@ -495,7 +496,7 @@ function recordHTML(r){
     <h4>Sources</h4><ul>${r.sources.map(s => `<li><a href="${href(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join('')}</ul>
     <button class="btn" type="button" id="copySum">Copy summary</button></div>
     <div class="todo night"><div class="todo-head"><h3>What to do now</h3><div class="seg" role="group" aria-label="Show steps for"><button type="button" data-aud="family">Families</button><button type="button" data-aud="it">School IT</button></div></div>
-    ${audience === 'it' ? `<div class="now"><b>Happening to you right now?</b> Disconnect affected machines from the network, and power them off only if you can't disconnect them. Save logs. Use phones, not email. Then call your insurer and report it to CISA and the <a href="https://www.ic3.gov/" target="_blank" rel="noopener">FBI</a>.${linkHTML(CISA)}</div>` : ''}
+    ${audience === 'it' ? `<div class="now"><b>Happening to you right now?</b> Disconnect affected machines from the network, and power them off only if you can't disconnect them. Save logs. Use phones, not email. Then call your insurer and report it to CISA and the <a href="https://www.ic3.gov/" target="_blank" rel="noopener">FBI</a>.${linkHTML(CISA_NOW)}</div>` : ''}
     <ol class="steps">${stepsHTML(stepsFor(r))}</ol>
     <button class="btn" type="button" id="copySteps">Copy these steps</button>
     <p class="fine">General guidance matched to this kind of incident, not instructions from the school.${audience === 'family' ? ' If the school has sent you a notice, follow that first.' : ''}</p></div></div>`;
