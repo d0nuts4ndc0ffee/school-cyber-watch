@@ -1,5 +1,30 @@
 [
   {
+    "id": "plainville-community-schools",
+    "name": "Plainville Community Schools and Town of Plainville",
+    "sector": "K-12",
+    "place": "Plainville, Connecticut",
+    "country": "United States",
+    "state": "Connecticut",
+    "date": "2026-12-14",
+    "dateApprox": true,
+    "type": "other",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "The town of Plainville said suspicious activity was found on the network it shares with the community schools, and it was contained by taking systems offline. As of 22 December the town's computers were still down while outside cybersecurity experts assessed them. The town said it saw no sign of a consequential data breach or compromised sensitive information. The date is approximate, as the town said only that the incident happened the week before; no attacker has been named and the effect on classes was not reported.",
+    "closure": "Not reported",
+    "sources": [
+      {
+        "label": "WFSB",
+        "url": "https://www.wfsb.com/2026/12/22/cybersecurity-issue-impacts-town-plainville-public-schools-network/"
+      }
+    ],
+    "status": "confirmed",
+    "addedAt": "2026-12-26",
+    "updatedAt": "2026-12-26"
+  },
+  {
     "id": "myschoolworx",
     "name": "MySchoolWorx (student information system vendor)",
     "sector": "Shared platform",

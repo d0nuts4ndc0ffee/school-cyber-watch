@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-26",
+    "summary": "Added 1 incident: a confirmed cybersecurity incident on the shared town and school network in Plainville, Connecticut (systems offline since mid-December, town reports no sign of a consequential data breach). No new developments on unconfirmed records.",
+    "added": [
+      "plainville-community-schools"
+    ],
+    "updated": []
+  },
+  {
     "date": "2026-12-25",
     "summary": "Added 1 incident: a confirmed vendor breach at MySchoolWorx, a student-information-system supplier to private K-12 schools, where enrollment forms with Social Security numbers were taken (schools and number of people not yet disclosed). Updated Duke (more units hit, device blocking, some services down past the holidays) and Carnegie Mellon (containment confirmed, no evidence of data theft). No new developments on unconfirmed records.",
     "added": [
