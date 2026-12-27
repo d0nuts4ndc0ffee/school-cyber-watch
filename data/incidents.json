@@ -1,5 +1,30 @@
 [
   {
+    "id": "university-of-arizona",
+    "name": "University of Arizona",
+    "sector": "Higher ed",
+    "place": "Tucson, Arizona",
+    "country": "United States",
+    "state": "Arizona",
+    "date": "2026-12-24",
+    "dateApprox": false,
+    "type": "other",
+    "impacts": [
+      "outage"
+    ],
+    "summary": "The university cut off access to systems that need a NetID and password, including email, Teams, the Brightspace learning platform, UAccess and Box, after what it described as a cybersecurity incident on 24 December. The measure was described as a precaution. The university has not said how the incident happened, whether any data was taken, who is responsible, or when access will return. Only one outlet report was found, so this stays unconfirmed for now.",
+    "closure": "No campus closure reported",
+    "sources": [
+      {
+        "label": "DysruptionHub",
+        "url": "https://dysruptionhub.com/university-of-arizona-cybersecurity-incident"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-27",
+    "updatedAt": "2026-12-27"
+  },
+  {
     "id": "plainville-community-schools",
     "name": "Plainville Community Schools and Town of Plainville",
     "sector": "K-12",
