@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-27T10:58:19Z",
+  "lastRunAt": "2026-12-28T10:52:26Z",
   "lastRunStatus": "ok",
-  "lastRunSummary": "Added University of Arizona (unconfirmed, NetID systems cut off after 24 Dec incident). Searched for developments on recent and unconfirmed records; no new confirmations found. No new school closures.",
+  "lastRunSummary": "Routine check: ran 13 US searches (district, college, region, breach-notice and follow-up queries). No new US incidents found and no new confirmations or developments on existing or unconfirmed records. No new school closures.",
   "coverageStart": "2026-01-01"
 }
