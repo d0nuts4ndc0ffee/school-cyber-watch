@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-29",
+    "summary": "Added 1 incident: The Gentlemen ransomware group claims about 80 GB of data, including identity documents, from Licking Heights Local School District in Ohio (unconfirmed; attacker claim only, no district statement found). No new official confirmations or developments on other unconfirmed records; University of Arizona still shows no newer public update.",
+    "added": [
+      "licking-heights-local-school-district"
+    ],
+    "updated": []
+  },
+  {
     "date": "2026-12-27",
     "summary": "Added 1 incident: the University of Arizona cut off NetID sign-in to email, Teams, Brightspace and other systems after a cybersecurity incident on 24 December (unconfirmed, single outlet; no cause, data impact or restoration date disclosed). No newer public updates found for other recent records.",
     "added": [

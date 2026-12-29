@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-28T10:52:26Z",
+  "lastRunAt": "2026-12-29T10:52:49Z",
   "lastRunStatus": "ok",
-  "lastRunSummary": "Routine check: ran 13 US searches (district, college, region, breach-notice and follow-up queries). No new US incidents found and no new confirmations or developments on existing or unconfirmed records. No new school closures.",
+  "lastRunSummary": "Ran 14 US searches. Added 1 unconfirmed incident (Licking Heights Local School District, Ohio; attacker claim only). No new confirmations or developments on other records; no new closures.",
   "coverageStart": "2026-01-01"
 }

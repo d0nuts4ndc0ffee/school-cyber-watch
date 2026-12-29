@@ -1,5 +1,31 @@
 [
   {
+    "id": "licking-heights-local-school-district",
+    "name": "Licking Heights Local School District",
+    "sector": "K-12",
+    "place": "Pataskala, Ohio",
+    "country": "United States",
+    "state": "Ohio",
+    "date": "2026-12-25",
+    "dateApprox": false,
+    "type": "ransom",
+    "impacts": [
+      "data",
+      "extortion"
+    ],
+    "summary": "The Gentlemen ransomware group listed the district on its leak site, claiming it holds about 80 GB of files including identity documents such as Social Security cards. The district has not publicly confirmed an incident, and the claim is unverified.",
+    "actor": "The Gentlemen (claimed)",
+    "sources": [
+      {
+        "label": "DeXpose (threat-intel report of leak-site claim)",
+        "url": "https://www.dexpose.io/the-gentlemen-ransomware-attack-targets-licking-heights-local-school-district/"
+      }
+    ],
+    "status": "unconfirmed",
+    "addedAt": "2026-12-29",
+    "updatedAt": "2026-12-29"
+  },
+  {
     "id": "university-of-arizona",
     "name": "University of Arizona",
     "sector": "Higher ed",
