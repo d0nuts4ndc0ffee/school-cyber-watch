@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-30",
+    "summary": "University of Arizona moved to confirmed: the university's own notices, KOLD/azfamily and The Record report the 24 December incident, and winter session classes were delayed. No cause, data impact or attacker disclosed. Ran 14 US searches; no new incidents or newer developments found on other records, including Licking Heights.",
+    "added": [],
+    "updated": [
+      "university-of-arizona"
+    ]
+  },
+  {
     "date": "2026-12-29",
     "summary": "Added 1 incident: The Gentlemen ransomware group claims about 80 GB of data, including identity documents, from Licking Heights Local School District in Ohio (unconfirmed; attacker claim only, no district statement found). No new official confirmations or developments on other unconfirmed records; University of Arizona still shows no newer public update.",
     "added": [
