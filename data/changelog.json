@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-31",
+    "summary": "University of Arizona: winter classes resumed on 29 December via a workaround, but NetID services, campus WiFi and Campus Health systems remain down, payroll appears affected, and the university cannot yet confirm whether financial data was stolen. Ran 17 US searches; no new incidents or developments found on other records.",
+    "added": [],
+    "updated": [
+      "university-of-arizona"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "summary": "University of Arizona moved to confirmed: the university's own notices, KOLD/azfamily and The Record report the 24 December incident, and winter session classes were delayed. No cause, data impact or attacker disclosed. Ran 14 US searches; no new incidents or newer developments found on other records, including Licking Heights.",
     "added": [],

@@ -39,8 +39,8 @@
       "outage",
       "closure"
     ],
-    "summary": "The university cut off access to systems that need a NetID and password, including email, Teams, Brightspace, UAccess, Box, Zoom and campus WiFi, after a cybersecurity incident on 24 December. It said it was working with outside vendors and cyber experts but gave no restoration date, and it has not identified a cause, confirmed whether personal data was exposed, or named an attacker. Winter session classes due to resume on 28 December were delayed.",
-    "closure": "Winter session classes delayed; no campus closure reported",
+    "summary": "The university cut off access to systems that need a NetID and password, including email, Teams, Brightspace, UAccess, Box, Zoom and campus WiFi, after a cybersecurity incident on 24 December. It said it was working with outside vendors and cyber experts but gave no restoration date, and it has not identified a cause or named an attacker. By 29 December winter classes had resumed using a workaround, but NetID-based services, campus WiFi and Campus Health systems were still down, payroll appeared affected, and the university said it could not confirm whether personal financial information was stolen.",
+    "closure": "Winter session classes delayed, resumed 29 December via workaround; no campus closure reported",
     "sources": [
       {
         "label": "DysruptionHub",
@@ -53,11 +53,15 @@
       {
         "label": "The Record",
         "url": "https://therecord.media/arizona-cyberattack-university-ai"
+      },
+      {
+        "label": "KJZZ",
+        "url": "https://www.kjzz.org/education/2026-12-29/winter-classes-resume-at-university-of-arizona-following-cyberattack-but-outages-continue"
       }
     ],
     "status": "confirmed",
     "addedAt": "2026-12-27",
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   {
     "id": "plainville-community-schools",
